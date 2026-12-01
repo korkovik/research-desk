@@ -1,0 +1,782 @@
+{
+  "date": "2026-12-01",
+  "categoryKey": "society-economy-education",
+  "categoryLabel": "Společnost, ekonomika a vzdělávání",
+  "language": "cs",
+  "entries": [
+    {
+      "candidate": {
+        "id": "openalex:W7165850568",
+        "title": "Peer racial representation at school, social experiences, and inflammation among Black adolescents.",
+        "abstract": "OBJECTIVE: In the United States, Black adults experience higher rates of chronic diseases compared with White adults. Low-grade inflammation is considered a key biological pathway underlying these disparities, and Black-White differences in inflammation have been observed as early as adolescence. However, the psychosocial predictors of low-grade inflammation for Black adolescents remain incompletely understood, with few studies examining how broader school-level factors shape psychosocial experiences that may contribute to low-grade inflammation. This longitudinal study examined (a) whether Black adolescents attending schools with a lower (vs. higher) proportion of Black students would experience greater discrimination and loneliness and (b) whether discrimination and loneliness, in turn, predicted low-grade inflammation 1 year later. METHOD: A sample of 306 Black adolescents (64% female, Mage = 17.6, range = 14-19) completed measures of discrimination and loneliness and provided blood samples to assess low-grade inflammation markers at baseline and 1 year later. School racial composition was obtained from the Department of Education databases. RESULTS: Results showed that attending schools with a lower proportion of Black students was associated with more discrimination (ß = -.15) but not loneliness (ß = -.01). In turn, discrimination and, less robustly, loneliness independently predicted prospective increases in low-grade inflammation over 1 year (ßs = .14). CONCLUSION: These findings suggest that, for Black adolescents, the racial composition of school environments may indirectly contribute to early disease risk by shaping their psychosocial experiences. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.1037/hea0001624",
+        "licence": "other-oa",
+        "source": "openalex",
+        "doi": "10.1037/hea0001624",
+        "openAlexId": "W7165850568",
+        "subfield": {
+          "id": "subfields/3312",
+          "name": "Sociology and Political Science"
+        },
+        "field": {
+          "id": "fields/33",
+          "name": "Social Sciences"
+        },
+        "topic": {
+          "id": "T10652",
+          "name": "Racial and Ethnic Identity Research"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://doi.org/10.1037/hea0001624",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Letian Huang",
+          "Edith Chen",
+          "Robin Hayen",
+          "Jungwon Kim",
+          "Veronica Passarelli",
+          "Phoebe H. Lam"
+        ],
+        "venue": "Health Psychology",
+        "indexedDate": "2026-06-26",
+        "referencedWorksCount": 0,
+        "tldr": "Findings suggest that, for Black adolescents, the racial composition of school environments may indirectly contribute to early disease risk by shaping their psychosocial experiences.",
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.9678,
+          "everydayRelevance": 1,
+          "freshness": 1,
+          "credibility": 0.705,
+          "total": 0.9458,
+          "explainDetail": {
+            "v": 1,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.2146
+          },
+          "everydayDomains": [
+            "school",
+            "health",
+            "mind"
+          ],
+          "subfieldKey": "subfields/3312",
+          "evidence": [
+            "total 0.9458 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.97 = P 1.00 − 0.45×t 0.00 − 0.15×j 0.21",
+            "outcome verbs (v 1.00): increases, lowers, predicted, associated with",
+            "recognisable subjects (s 1.00): adolescents (title, ×2), students, adults, schools (title, ×2)",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.21): 5/233 abstract tokens are long or alphanumeric",
+            "everyday relevance 1.00: 3 domain(s) — school, health, mind",
+            "everyday terms (6): school, schools, student, students, disease, loneliness",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-01)",
+            "credibility 0.71 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 0.80 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Health Psychology",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 0.80: open access without an open licence (repository copy)",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        }
+      },
+      "summary": {
+        "souhrn": "Černošští teenageři v USA, kteří chodí do školy s menším podílem černošských spolužáků, hlásí častěji zkušenost s diskriminací. O rok později se to u nich ukáže i v krvi. Mají mírně zvýšený dlouhodobý zánět (low-grade inflammation) — tedy trvalé slabé podráždění obranného systému těla, které bývá předstupněm srdečních a metabolických onemocnění. Vědci sledovali 306 dospívajících ve věku od 14 do 19 let, což odpovídá zhruba deseti školním třídám. Pocit osamělosti se složením školy nesouvisel, zato s pozdějším zánětem ano, i když slaběji.",
+        "podrobneVysvetleni": "Výzkumníci pracovali se vzorkem 306 černošských dospívajících z USA, z nichž necelé dvě třetiny tvořily dívky. Průměrný věk byl 17,6 roku, většina z nich tedy chodila do posledních ročníků střední školy. Účastníci dvakrát v odstupu jednoho roku vyplnili dotazníky. Odpovídali v nich, jak často zažívají diskriminaci a jak moc se cítí osamělí. Pokaždé také dali vzorek krve, v němž laboratoř měřila ukazatele mírného dlouhodobého zánětu. Údaj o tom, kolik černošských studentů chodí do dané školy, vzali vědci z databází amerického ministerstva školství.\n\nUkázalo se, že čím méně černošských spolužáků kolem sebe student měl, tím častěji popisoval diskriminaci. Statistický ukazatel síly tohoto vztahu vyšel −0,15, což je slabá, ale zřetelná souvislost. S pocitem osamělosti naopak složení školy nesouviselo prakticky vůbec. Diskriminace pak předpovídala, že se zánětlivé ukazatele v krvi během následujícího roku zvýší. Podobně, ale méně spolehlivě, to platilo i pro osamělost. Oba tyto vztahy byly opět slabé, se silou 0,14. Jde tedy o tendenci patrnou napříč celou skupinou, ne o osud konkrétního jednotlivce.\n\nAutoři z toho vyvozují, že prostředí školy může nepřímo ovlivňovat zdraví. Ne tím, co se tam učí, ale tím, co tam dospívající zažívají od okolí.",
+        "procJeToDulezite": "Naznačuje to, že sociální klima ve škole se neprojeví jen na náladě a známkách, ale může zanechat stopu i v tělesném zdraví. Pro učitele i rodiče je to důvod brát opakované vylučování nebo posměch vážně jako zdravotní téma.",
+        "poznamkaKOmezenim": "Jde o pozorování zhruba tří set lidí po dobu jednoho roku, takže výsledek ukazuje souvislost, nikoli jistou příčinu, a zjištěné vztahy jsou slabé."
+      },
+      "verification": null,
+      "checks": {
+        "ok": true,
+        "status": "pass",
+        "hard": [],
+        "soft": [
+          {
+            "block": "all",
+            "rule": "long-words",
+            "ruleId": "readability:R6",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "share5Syllables=0.077",
+            "messageCs": "Příliš mnoho abstraktních dlouhých slov (8 % slov má pět a více slabik). Nahraďte je konkrétními, kratšími slovy.",
+            "detail": "readability:R6 @ all[0,0]: share5Syllables=0.077"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7170508015",
+        "title": "Trends in Sexual Harassment in the United States: Analysis of the 2018 and 2024 #MeToo Surveys.",
+        "abstract": "Objectives. To evaluate change in past-year sexual harassment from 2018 to 2024. Methods. #MeToo surveys assessed past-year sexual harassment with US adults (n = 5293) recruited via phone and online in 2018 and 2024. Logistic regression analysis estimated the odds of reporting past-year sexual harassment in 2024 relative to 2018, adjusting for sociodemographics. Results. Reported past-year sexual harassment doubled, from 10.7% in 2018 to 24.3% in 2024 (men: 6.7% to 15.2%; women: 14.3% to 31.8%; P < .001). The odds of reporting past-year sexual harassment were nearly 3 times higher in 2024 than in 2018 (adjusted odds ratio = 2.80; 95% confidence interval = 2.35, 3.33). Conclusions. Reported past-year sexual harassment in the United States increased from 2018 to 2024, indicating either an increase in sexual harassment or an increase in disclosure rates after the #MeToo movement. Although prior evidence indicates that awareness and policy protections for workplace harassment have improved since the #MeToo movement, this has not led to decreases in sexual harassment. Future policies should expand protection from sexual harassment to include public and online spaces and support stronger accountability structures. (Am J Public Health. 2026;116(12):2004-2008. https://doi.org/10.2105/AJPH.2026.308577).",
+        "date": "2026-12-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42492041",
+        "licence": null,
+        "source": "openalex",
+        "doi": "10.2105/ajph.2026.308577",
+        "openAlexId": "W7170508015",
+        "subfield": {
+          "id": "subfields/3318",
+          "name": "Gender Studies"
+        },
+        "field": {
+          "id": "fields/33",
+          "name": "Social Sciences"
+        },
+        "topic": {
+          "id": "T11548",
+          "name": "Sexual Assault and Victimization Studies"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": false,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Anita Raj",
+          "Clare Daniel",
+          "Priyanka Patel",
+          "Namratha Rao",
+          "Kuriath S. James"
+        ],
+        "venue": "PubMed",
+        "indexedDate": "2026-07-25",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.9164,
+          "everydayRelevance": 0.9,
+          "freshness": 1,
+          "credibility": 0.7377,
+          "total": 0.9019,
+          "explainDetail": {
+            "v": 1,
+            "s": 1,
+            "q": 1,
+            "c": 0.7,
+            "t": 0,
+            "j": 0.1571
+          },
+          "everydayDomains": [
+            "screens",
+            "health",
+            "work"
+          ],
+          "subfieldKey": "subfields/3318",
+          "evidence": [
+            "total 0.9019 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.92 = P 0.94 − 0.45×t 0.00 − 0.15×j 0.16",
+            "outcome verbs (v 1.00): increased, increases, improved, doubled, decreases, led to",
+            "recognisable subjects (s 1.00): adults, women, men, phones",
+            "quantified effect (q 1): percentage, p-value, sample size, times higher/lower",
+            "title concreteness (c 0.70): −0.3 no outcome verb or recognisable subject in the title",
+            "jargon density (j 0.16): 3/191 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.90: 3 domain(s) — screens, health, work",
+            "everyday terms (3): online, health, workplace",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-01)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.93 + 0.20×c3 0.30 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in PubMed",
+            "c2 0.93: n = 5293",
+            "c3 0.30: closed or bronze — the reader cannot follow the link and read it",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Podíl dospělých Američanů, kteří uvedli, že je někdo během uplynulého roku sexuálně obtěžoval, se mezi lety 2018 a 2024 zdvojnásobil — z 10,7 % (tedy zhruba jeden člověk z deseti) na 24,3 % (zhruba jeden ze čtyř). Data pocházejí ze dvou průzkumů nazvaných #MeToo, do nichž se telefonicky i přes internet zapojilo dohromady 5293 dospělých. U žen stoupl podíl ze 14,3 % (přibližně jedna žena ze sedmi) na 31,8 % (zhruba každá třetí), u mužů z 6,7 % (zhruba jeden muž z patnácti) na 15,2 % (přibližně jeden ze sedmi). Autoři zdůrazňují, že čísla nemusí znamenat jen více obtěžování — část nárůstu může být tím, že lidé dnes o takové zkušenosti častěji mluví. Tak či tak platí, že větší povědomí a přísnější pravidla na pracovištích po hnutí #MeToo k poklesu nevedly.",
+        "podrobneVysvetleni": "Výzkumníci porovnali dvě vlny stejného průzkumu. V roce 2018 a znovu v roce 2024 oslovili dospělé obyvatele Spojených států telefonicky i přes internet, dohromady 5293 lidí, a mimo jiné se jich ptali, zda během posledního roku zažili sexuální obtěžování. Aby šlo obě vlny spravedlivě srovnat, přepočítali odpovědi s ohledem na složení vzorku — tedy na věk, pohlaví, vzdělání a další základní údaje. Po tomto přepočtu vyšlo, že lidé v roce 2024 uváděli obtěžování zhruba třikrát častěji než lidé v roce 2018. Odborně se takovému srovnání říká poměr šancí (odds ratio); zde vyšel 2,80, tedy téměř trojnásobná šance — jako kdyby tam, kde by v roce 2018 odpověděl kladně jeden člověk, odpověděli v roce 2024 skoro tři. Statistická nejistota tohoto odhadu sahá od 2,35 do 3,33, takže i při nejopatrnějším výkladu jde o více než dvojnásobek. Co to znamená, autoři nechávají otevřené. Buď obtěžování skutečně přibylo, nebo o něm lidé po hnutí #MeToo častěji mluví, případně obojí zároveň. Jisté je, že větší povědomí a lepší ochrana na pracovištích, o kterých hovoří dřívější výzkumy, se v těchto číslech jako pokles neprojevily. Autoři proto navrhují rozšířit ochranu i mimo pracoviště — na veřejná místa a na internet — a posílit mechanismy, které pachatele skutečně volají k odpovědnosti.",
+        "procJeToDulezite": "Podle těchto dat se obtěžování netýká jen pracovišť a jen žen, a opatření zavedená po roce 2017 zatím výskyt nesnížila. To je podstatné pro každého, kdo ve škole nebo v zaměstnání řeší, jak takové chování předcházet a jak na ně reagovat.",
+        "poznamkaKOmezenim": "Průzkum stojí na tom, co lidé sami uvedli, takže nelze rozlišit, nakolik jde o skutečný nárůst obtěžování a nakolik o větší ochotu o něm mluvit; jde také o dvě časové vlny, ne o sledování stejných lidí v čase."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 0,
+              "end": 213
+            },
+            "matchedText": "Podíl dospělých Američanů, kteří uvedli, že je někdo během uplynulého roku sexuálně obtěžoval, se mezi lety 2018 a 2024 zdvojnásobil — z 10,7 % (tedy zhruba jeden člověk z deseti) na 24,3 % (zhruba jeden ze čtyř).",
+            "messageCs": "Tato věta má 36 slov a je moc dlouhá: „Podíl dospělých Američanů, kteří uvedli, že je někdo během uplynulého roku sexu…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[0,213]: Podíl dospělých Američanů, kteří uvedli, že je někdo během uplynulého roku sexuálně obtěžoval, se mezi lety 2018 a 2024 zdvojnásobil — z 10,7 % (tedy zhruba jeden člověk z deseti) na 24,3 % (zhruba jeden ze čtyř)."
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=21.94",
+            "messageCs": "Věty jsou v průměru moc dlouhé (21,9 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=21.94"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R3",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "longSentenceCount=4",
+            "messageCs": "Počet vět delších než 30 slov: 4. Zkraťte je na dvě kratší věty.",
+            "detail": "readability:R3 @ all[0,0]: longSentenceCount=4"
+          }
+        ],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 737,
+              "end": 745
+            },
+            "matchedText": " #MeToo ",
+            "messageCs": "Text opisuje původní název článku („ #MeToo “). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ souhrn[737,745]:  #MeToo "
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 54,
+              "end": 62
+            },
+            "matchedText": "e 2018 a",
+            "messageCs": "Text opisuje původní název článku („e 2018 a“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[54,62]: e 2018 a"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 935,
+              "end": 943
+            },
+            "matchedText": " #MeToo ",
+            "messageCs": "Text opisuje původní název článku („ #MeToo “). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[935,943]:  #MeToo "
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7138035504",
+        "title": "Family and environmental strengths related to the adjustment of young children experiencing housing loss.",
+        "abstract": "OBJECTIVE: Young children are overrepresented among people who lose housing in the United States, and the stressors of housing loss pose both direct and indirect threats to their development. Furthermore, children experiencing housing loss have often faced many other adversities, such as racism and exposure to neighborhood-level risks. At the same time, many go on to meet developmental milestones, including positive socioemotional adjustment. This study used a developmental resilience science lens to document psychosocial adjustment (measured via the Strengths and Difficulties Questionnaire) of young children in an emergency shelter in a U.S. city and identify environmental factors associated with this positive outcome. METHOD: Participants were 125 caregivers (M = 31.61 years old, SD = 8.12; 84.0% biological mothers) and their children (M = 5.29 years old, SD = 0.86; 61.6% Black, 20.8% bi/multiracial, 9.6% Native American, 4.8% White). In the shelter setting, caregivers completed surveys and structured interaction tasks with children. Hierarchical linear regression was used. RESULTS: Parenting quality and lower cumulative adversity were associated with better child psychosocial adjustment, but no interaction effect was observed between the two. Access to community resources (environmental safety and daycare/preschool enrollment) did not relate to psychosocial adjustment. CONCLUSIONS: These findings support growing evidence that parenting protects development amid housing loss and related risks and that housing instability can disrupt community-level resilience resources, increasing the relative importance of proximal protections like parenting. Strengthening caregivers' functioning while maintaining children's access to community resources can protect child well-being amid housing loss. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.1037/tra0002114",
+        "licence": null,
+        "source": "openalex",
+        "doi": "10.1037/tra0002114",
+        "openAlexId": "W7138035504",
+        "subfield": {
+          "id": "subfields/3312",
+          "name": "Sociology and Political Science"
+        },
+        "field": {
+          "id": "fields/33",
+          "name": "Social Sciences"
+        },
+        "topic": {
+          "id": "T11464",
+          "name": "Homelessness and Social Issues"
+        },
+        "citedByCount": 1,
+        "isOpenAccess": false,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Hopewell R. Hodges",
+          "Alyssa R. Palmer",
+          "Fanita A. Tyrell",
+          "Kayla M. Nelson",
+          "Cara M. Lucke",
+          "Kathleen Francis",
+          "Madelyn H. Labella",
+          "Ann S. Masten"
+        ],
+        "venue": "Psychological Trauma Theory Research Practice and Policy",
+        "indexedDate": "2026-03-18",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.8887,
+          "everydayRelevance": 1,
+          "freshness": 1,
+          "credibility": 0.605,
+          "total": 0.9002,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.1587
+          },
+          "everydayDomains": [
+            "housing",
+            "family",
+            "mind"
+          ],
+          "subfieldKey": "subfields/3312",
+          "evidence": [
+            "total 0.9002 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.89 = P 0.91 − 0.45×t 0.00 − 0.15×j 0.16",
+            "outcome verbs (v 0.75): lowers, protects, associated with",
+            "recognisable subjects (s 1.00): participants, children (title, ×2), mothers",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.16): 4/252 abstract tokens are long or alphanumeric",
+            "everyday relevance 1.00: 3 domain(s) — housing, family, mind",
+            "everyday terms (8): housing, neighborhood, child, children, parenting, caregiver, family, well-being",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-01)",
+            "credibility 0.61 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 0.30 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Psychological Trauma Theory Research Practice and Policy",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 0.30: closed or bronze — the reader cannot follow the link and read it",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Děti jsou mezi lidmi, kteří v USA přijdou o bydlení, zastoupené nadprůměrně často. Výzkumný tým oslovil v jednom městském azylovém domě 125 pečujících osob a jejich děti ve věku kolem pěti let. Pečující vyplnili dotazníky a s dětmi plnili zadané společné úkoly. Lépe na tom psychicky byly děti, s nimiž rodič jednal vstřícněji a citlivěji, a také ty, které měly za sebou méně nahromaděných těžkostí. Dostupnost zdrojů v okolí, tedy bezpečí v sousedství a docházka do školky, se s psychickým stavem dětí nepojila.",
+        "podrobneVysvetleni": "Autoři vycházeli z přístupu, který u dětí v těžkých podmínkách hledá nejen problémy, ale i to, co je chrání. Zkoumaný vzorek tvořilo 125 pečujících osob a jejich děti v jednom azylovém domě pro lidi bez bydlení. Pečující byli v průměru necelých dvaatřicet let staří, v 84 procentech případů šlo o biologickou matku — tedy zhruba v pěti případech ze šesti. Děti byly v průměru pětileté. Černošských dětí byly ve vzorku zhruba tři pětiny, dětí dvou a více etnik asi pětina, dětí z původních amerických národů přibližně desetina a bílých dětí asi jedno z dvaceti. Psychický stav dětí měřil rozšířený dotazník silných stránek a obtíží (Strengths and Difficulties Questionnaire), který se ptá na chování, emoce a vztahy s vrstevníky. Kvalitu rodičovství výzkumníci posuzovali i přímo, ze společných úkolů rodiče s dítětem. Výsledky ukázaly dvě souvislosti. Děti se měly lépe tam, kde bylo rodičovství vřelejší a citlivější. A také tam, kde se v životě dítěte nasčítalo méně náročných zkušeností. Obě věci přitom působily nezávisle na sobě — dobré rodičovství tedy nevyrovnalo následky velkého množství těžkostí. Zdroje v okolí se k psychickému stavu dětí nevázaly vůbec. Autoři to vysvětlují tím, že ztráta bydlení vazby na okolí přetrhá, a tím roste váha toho, co má dítě nablízku: vlastní rodiny.",
+        "procJeToDulezite": "Ukazuje to, kam v krizi bydlení směřovat podporu nejdřív: k samotným pečujícím, protože vztah s nimi zůstává dítěti i ve chvíli, kdy ztratí domov, školku i známé sousedství.",
+        "poznamkaKOmezenim": "Jde o jednorázové měření na 125 rodinách z jediného azylového domu, takže výsledky ukazují jen souvislosti, nikoli to, co co způsobilo, a nemusí platit jinde."
+      },
+      "verification": null,
+      "checks": {
+        "ok": true,
+        "status": "pass",
+        "hard": [],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 136,
+              "end": 139
+            },
+            "matchedText": "125",
+            "messageCs": "Číslo „125“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „125 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[136,139]: 125"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 386,
+              "end": 560
+            },
+            "matchedText": "Černošských dětí byly ve vzorku zhruba tři pětiny, dětí dvou a více etnik asi pětina, dětí z původních amerických národů přibližně desetina a bílých dětí asi jedno z dvaceti.",
+            "messageCs": "Tato věta má 29 slov a je moc dlouhá: „Černošských dětí byly ve vzorku zhruba tři pětiny, dětí dvou a více etnik asi p…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ podrobneVysvetleni[386,560]: Černošských dětí byly ve vzorku zhruba tři pětiny, dětí dvou a více etnik asi pětina, dětí z původních amerických národů přibližně desetina a bílých dětí asi jedno z dvaceti."
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=16.53",
+            "messageCs": "Věty jsou v průměru moc dlouhé (16,5 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=16.53"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7150886224",
+        "title": "Exploring trauma-informed organizational practices and self-care: Strengthening resilience factors among child welfare workers.",
+        "abstract": "OBJECTIVE: Child welfare workers are at risk of secondary traumatic stress as a consequence of their work. Self-care strategies could help mitigate negative symptoms, improve well-being, and enhance resilience. This study explored associations between trauma-informed organizational practices and self-care behaviors among child welfare workers. METHOD: Data were collected in a Midwestern state, using an online, repeated cross-sectional survey. Participants were child welfare workers from the public and private agencies. Surveys administered annually from 2020 to 2023 measured organizational activities, safety practices, and leadership practices. Self-care was assessed in terms of the number and frequency of self-care activities. Generalized estimating equations were used to analyze the associations between organizational practices and self-care, accounting for missing data. RESULTS: This exploratory study found three types of trauma-informed organizational practices had positive and significant associations with both the number and frequency of self-care activities. Specifically, resilience-building activities (b = 0.04, p < .001), safety practices (b = 0.04, p < .001), and leadership practices (b = 0.04, p < .001) were linked to greater engagement in self-care. Additionally, these practices were associated with more frequent self-care (organizational resilience-building: b = 0.18, p < .001; safety practices: b = 0.16, p < .001; and leadership practices: b = 0.10, p < .001). CONCLUSIONS: Organizational strategies, including resilience-building, promoting safety, and supportive leadership, may influence workers' self-care behaviors. Findings suggest systemic changes are needed to enhance resilience, mitigate secondary traumatic stress, and improve retention. Future research should explore long-term impacts of organizational practices on job satisfaction, retention, and well-being. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.1037/tra0002169",
+        "licence": "cc-by-nc-nd",
+        "source": "openalex",
+        "doi": "10.1037/tra0002169",
+        "openAlexId": "W7150886224",
+        "subfield": {
+          "id": "subfields/3321",
+          "name": "Public Administration"
+        },
+        "field": {
+          "id": "fields/33",
+          "name": "Social Sciences"
+        },
+        "topic": {
+          "id": "T11028",
+          "name": "Social Work Education and Practice"
+        },
+        "citedByCount": 1,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://doi.org/10.1037/tra0002169",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Shelby L. Clark",
+          "Brennan J. Miller",
+          "Becci A. Akin",
+          "Kristen Theile",
+          "Kate Whittenbury",
+          "Matthew Brooks",
+          "Sarah Bryant",
+          "Kortney Carr",
+          "Vickie McArthur"
+        ],
+        "venue": "Psychological Trauma Theory Research Practice and Policy",
+        "indexedDate": "2026-04-07",
+        "referencedWorksCount": 39,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.8345,
+          "everydayRelevance": 1,
+          "freshness": 1,
+          "credibility": 0.745,
+          "total": 0.8981,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.52
+          },
+          "everydayDomains": [
+            "screens",
+            "work",
+            "family",
+            "mind"
+          ],
+          "subfieldKey": "subfields/3321",
+          "evidence": [
+            "total 0.8981 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.83 = P 0.91 − 0.45×t 0.00 − 0.15×j 0.52",
+            "outcome verbs (v 0.75): improves, associated with, linked to",
+            "recognisable subjects (s 1.00): participants, workers (title, ×2), buildings",
+            "quantified effect (q 1): p-value",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.52): 13/250 abstract tokens are long or alphanumeric",
+            "everyday relevance 1.00: 4 domain(s) — screens, work, family, mind",
+            "everyday terms (7): online, work, worker, job, child, stress, well-being",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-01)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Psychological Trauma Theory Research Practice and Policy",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by-nc-nd",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Lidé, kteří v sociálně-právní ochraně dětí denně pracují s týranými a zanedbávanými dětmi, si z té práce často odnášejí takzvaný sekundární traumatický stres — tedy obtíže podobné traumatu, které nezažili sami, ale vyslechli je od druhých. Američtí autoři se čtyři roky po sobě ptali pracovníků veřejných i soukromých organizací v jednom státě Středozápadu, co pro ně zaměstnavatel dělá a jak sami o sebe pečují. Ukázalo se, že tam, kde organizace cíleně posiluje odolnost svých lidí, dbá na jejich bezpečí a kde vedoucí podporují své týmy, zaměstnanci uvádějí víc druhů péče o sebe i častější péči o sebe. Souvislosti byly ve všech třech případech malé, ale konzistentní. Autoři z toho vyvozují, že péče o sebe není jen soukromá věc jednotlivce: hodně záleží na tom, jaké prostředí kolem něj organizace vytvoří.",
+        "podrobneVysvetleni": "Data vznikla z online dotazníku, který pracovníci vyplňovali každoročně od roku 2020 do roku 2023 v jednom státě amerického Středozápadu. Nešlo o dlouhodobé sledování stále týchž lidí, ale o opakovaný průřezový sběr — tedy momentku situace pořízenou pokaždé znovu, s částečně jinými respondenty. Dotazník měřil tři okruhy toho, co organizace dělá: aktivity posilující odolnost zaměstnanců, péči o jejich bezpečí a způsob, jakým se chová vedení. Péči o sebe autoři zjišťovali dvěma způsoby — kolika různým činnostem se člověk věnuje a jak často. Výsledky zpracovali statistickou metodou, která si poradí i s tím, že část lidí některé odpovědi vynechala.\n\nVšechny tři okruhy souvisely s péčí o sebe pozitivně. Sílu té souvislosti vyjadřují čísla, u nichž platí jednoduché pravidlo: čím vyšší hodnota, tím těsnější vazba, a nula by znamenala žádnou. U počtu různých činností vyšlo u všech tří okruhů shodně 0,04, tedy vazba slabá, ale stabilní. U četnosti péče o sebe byla o něco výraznější: 0,18 u aktivit posilujících odolnost, 0,16 u péče o bezpečí a 0,10 u chování vedoucích — nejsilněji se tedy s častější péčí o sebe pojilo to, když organizace odolnost svých lidí vědomě podporuje, nejslaběji samotný styl vedení. Všechny souvislosti byly statisticky spolehlivé, což znamená, že je nepravděpodobné, aby vznikly pouhou náhodou.",
+        "procJeToDulezite": "Rada „pečujte o sebe\" padá na hlavu jednotlivce, ale tahle práce naznačuje, že hodně záleží na zaměstnavateli — a to platí i v dalších náročných profesích, třeba ve školství nebo zdravotnictví.",
+        "poznamkaKOmezenim": "Jde o průzkumnou studii z jediného amerického státu, založenou na tom, co lidé sami o sobě uvedli, takže neukazuje, co je příčina a co následek — je možné, že lidé pečující o sebe si spíš všímají toho, co pro ně organizace dělá."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 942,
+              "end": 1216
+            },
+            "matchedText": "U četnosti péče o sebe byla o něco výraznější: 0,18 u aktivit posilujících odolnost, 0,16 u péče o bezpečí a 0,10 u chování vedoucích — nejsilněji se tedy s častější péčí o sebe pojilo to, když organizace odolnost svých lidí vědomě podporuje, nejslaběji samotný styl vedení.",
+            "messageCs": "Tato věta má 48 slov a je moc dlouhá: „U četnosti péče o sebe byla o něco výraznější: 0,18 u aktivit posilujících odol…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ podrobneVysvetleni[942,1216]: U četnosti péče o sebe byla o něco výraznější: 0,18 u aktivit posilujících odolnost, 0,16 u péče o bezpečí a 0,10 u chování vedoucích — nejsilněji se tedy s častější péčí o sebe pojilo to, když organizace odolnost svých lidí vědomě podporuje, nejslaběji samotný styl vedení."
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=22.69",
+            "messageCs": "Věty jsou v průměru moc dlouhé (22,7 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=22.69"
+          }
+        ],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 317,
+              "end": 326
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ souhrn[317,326]:  organiza"
+          },
+          {
+            "block": "souhrn",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 436,
+              "end": 445
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ souhrn[436,445]:  organiza"
+          },
+          {
+            "block": "souhrn",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 792,
+              "end": 801
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ souhrn[792,801]:  organiza"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_english_original:prurezovy",
+            "span": {
+              "start": 201,
+              "end": 210
+            },
+            "matchedText": "průřezový",
+            "messageCs": "U termínu „průřezová studie“ chybí při prvním použití anglický originál v závorce (např. „průřezová studie (cross-sectional)“). Čtenář ten anglický výraz potká jinde (§2).",
+            "detail": "jargon:no_english_original:prurezovy @ podrobneVysvetleni[201,210]: průřezový"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 330,
+              "end": 339
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[330,339]:  organiza"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 1135,
+              "end": 1144
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[1135,1144]:  organiza"
+          },
+          {
+            "block": "poznamkaKOmezenim",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 211,
+              "end": 220
+            },
+            "matchedText": " organiza",
+            "messageCs": "Text opisuje původní název článku („ organiza“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ poznamkaKOmezenim[211,220]:  organiza"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R3",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "longSentenceCount=3",
+            "messageCs": "Počet vět delších než 30 slov: 3. Zkraťte je na dvě kratší věty.",
+            "detail": "readability:R3 @ all[0,0]: longSentenceCount=3"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R9",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "compositeIndex=46.9",
+            "messageCs": "Text se celkově čte těžko (index 47 ze 100). Zkraťte věty a nahraďte odborná slova běžnými.",
+            "detail": "readability:R9 @ all[0,0]: compositeIndex=46.9"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7168173701",
+        "title": "Attitudes and intentions toward prenuptial marriage contracts.",
+        "abstract": "OBJECTIVE: Prenuptial marriage contracts can make the divorce process easier for separating couples and their children, yet few people enter them. To better understand public perceptions of these contracts, this research sought to identify predictors of attitudes and intentions toward prenuptial agreements and determine whether these outcomes can be manipulated. HYPOTHESES: Study 1 had no directional hypotheses. Study 2 replicated and extended Study 1. Consistent with Study 1 results, we hypothesized that beliefs about contracts (e.g., they are unromantic) would be stronger predictors of positive attitudes and intentions than other variables (e.g., age, education). We also predicted that participants who learned about prenuptial agreements would report more positive attitudes and intentions toward them than those who did not learn about them. METHOD: In Study 1, romantically attached participants (60.26% women, 65.89% White, Mage = 30.36) from an online sample reported on themselves, their relationships, and their attitudes, intentions, and beliefs regarding prenuptial agreements. Using an online sample, Study 2 (50.47% women, 68.14% White, Mage = 43.92) collected similar information. We also conducted an experiment in which we randomly assigned participants to read a news article about prenuptial agreements or an unrelated topic. RESULTS: In Studies 1 and 2, demographic (age, education), individual (religiosity, attachment style), and relationship (satisfaction, length) characteristics were generally weak predictors of prenuptial agreement attitudes and intentions. In contrast, beliefs about the contracts accounted for considerably more variance, suggesting that attitudes and intentions toward these agreements are more strongly associated with perceptions of how they work, rather than with personal or relationship traits. Study 2 also demonstrated that a simple informational intervention was sufficient to shift views on prenuptial agreements. CONCLUSIONS: Findings have implications for policymakers seeking to increase the use of prenuptial contracting to reduce the negative consequences of divorce and divorce litigation. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+        "date": "2026-12-01",
+        "url": "https://doi.org/10.1037/lhb0000598",
+        "licence": null,
+        "source": "openalex",
+        "doi": "10.1037/lhb0000598",
+        "openAlexId": "W7168173701",
+        "subfield": {
+          "id": "subfields/3317",
+          "name": "Demography"
+        },
+        "field": {
+          "id": "fields/33",
+          "name": "Social Sciences"
+        },
+        "topic": {
+          "id": "T10585",
+          "name": "Family Dynamics and Relationships"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": false,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Nicolyn H. Charlot",
+          "Samantha Joel",
+          "Claire Houston"
+        ],
+        "venue": "Law and Human Behavior",
+        "indexedDate": "2026-07-14",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.8726,
+          "everydayRelevance": 0.9,
+          "freshness": 1,
+          "credibility": 0.605,
+          "total": 0.8657,
+          "explainDetail": {
+            "v": 1,
+            "s": 0.75,
+            "q": 1,
+            "c": 0.7,
+            "t": 0,
+            "j": 0.0329
+          },
+          "everydayDomains": [
+            "screens",
+            "work",
+            "family"
+          ],
+          "subfieldKey": "subfields/3317",
+          "evidence": [
+            "total 0.8657 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.87 = P 0.88 − 0.45×t 0.00 − 0.15×j 0.03",
+            "outcome verbs (v 1.00): reduces, increases, predicted, extended, associated with",
+            "recognisable subjects (s 0.75): participants, children, women",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 0.70): −0.3 no outcome verb or recognisable subject in the title",
+            "jargon density (j 0.03): 1/304 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.90: 3 domain(s) — screens, work, family",
+            "everyday terms (3): online, work, children",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-01)",
+            "credibility 0.61 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 0.30 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Law and Human Behavior",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 0.30: closed or bronze — the reader cannot follow the link and read it",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Jestli někdo uvažuje o předmanželské smlouvě, nerozhoduje o tom jeho věk, vzdělání, víra ani to, jak je ve vztahu spokojený. Rozhoduje hlavně to, co si o takových smlouvách myslí — třeba zda je považuje za neromantické. Vědci se ptali dvou skupin lidí z internetových panelů a v druhé studii navíc náhodně rozdělili účastníky: jedni si přečetli novinový článek o předmanželských smlouvách, druzí článek o něčem jiném. Ti, kdo se o smlouvách něco dozvěděli, k nim pak měli vstřícnější postoj a častěji uvažovali, že by ji sami uzavřeli. Jinými slovy: překážkou není povaha ani stav vztahu, ale to, že lidé o téhle možnosti nevědí, jak doopravdy funguje.",
+        "podrobneVysvetleni": "Předmanželská smlouva dopředu určí, jak se vypořádá majetek, kdyby manželství skončilo. Může tím usnadnit rozvod párům i jejich dětem, přesto ji uzavírá málokdo. Autoři chtěli zjistit, proč. V první studii oslovili lidi žijící ve vztahu z internetového vzorku — šest z deseti byly ženy, průměrný věk přibližně 30 let. Ptali se jich na ně samotné, na jejich vztah a na to, co si o předmanželských smlouvách myslí. Druhá studie to zopakovala na starším vzorku, kde byl průměrný věk necelých 44 let a mužů a žen bylo zhruba stejně. Navíc přidala pokus: počítač náhodně rozdělil účastníky na dvě skupiny. Jedna si přečetla novinový článek o předmanželských smlouvách, druhá článek o nesouvisejícím tématu. Výsledek byl v obou studiích podobný. Věk, vzdělání, religiozita, způsob, jakým se člověk váže na partnera, spokojenost ve vztahu ani jeho délka postoje k smlouvám téměř nevysvětlovaly. Zato přesvědčení o samotných smlouvách — například že jsou neromantické nebo že počítají s rozchodem — vysvětlovalo podstatně víc. A krátké přečtení jednoho článku stačilo na to, aby se názory posunuly příznivějším směrem. To je pro téma, o kterém se běžně nemluví, poměrně slabý zásah s měřitelným účinkem. Autoři z toho vyvozují, že pokud chce stát rozvody zjednodušit a zlevnit, má smysl lidem vysvětlovat, jak takové smlouvy fungují — nikoli cílit na konkrétní skupiny obyvatel.",
+        "procJeToDulezite": "Rozvod bývá pro rodiny s dětmi finančně i citově vyčerpávající a předmanželská smlouva může spory zkrátit — tahle studie naznačuje, že hlavní překážkou je obyčejná neznalost, kterou lze odstranit srozumitelným vysvětlením.",
+        "poznamkaKOmezenim": "Oba vzorky pocházejí z internetových panelů v americkém prostředí s odlišným právem i zvyklostmi, pokus měřil jen posun postojů a úmyslů hned po přečtení článku — nikoli to, zda někdo smlouvu skutečně uzavřel."
+      },
+      "verification": null,
+      "checks": {
+        "ok": true,
+        "status": "pass",
+        "hard": [],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 220,
+              "end": 417
+            },
+            "matchedText": "Vědci se ptali dvou skupin lidí z internetových panelů a v druhé studii navíc náhodně rozdělili účastníky: jedni si přečetli novinový článek o předmanželských smlouvách, druzí článek o něčem jiném.",
+            "messageCs": "Tato věta má 30 slov a je moc dlouhá: „Vědci se ptali dvou skupin lidí z internetových panelů a v druhé studii navíc n…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[220,417]: Vědci se ptali dvou skupin lidí z internetových panelů a v druhé studii navíc náhodně rozdělili účastníky: jedni si přečetli novinový článek o předmanželských smlouvách, druzí článek o něčem jiném."
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=17.20",
+            "messageCs": "Věty jsou v průměru moc dlouhé (17,2 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=17.20"
+          }
+        ]
+      }
+    }
+  ],
+  "shortfall": null,
+  "degradations": [],
+  "generatedAt": "2026-12-01T05:35:09.928Z",
+  "generatedOn": "2026-12-01",
+  "schemaVersion": 1
+}

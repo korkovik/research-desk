@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Společnost, ekonomika a vzdělávání – 1. prosince 2026 – Research Desk</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fbfaf7;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  /* Long DOIs and URLs must wrap instead of pushing the page sideways. */
+  overflow-wrap: break-word;
+}
+.wrap { max-width: 38rem; margin: 0 auto; padding: 1.4rem 1.1rem 3rem; }
+a { color: #10467a; }
+a:visited { color: #5a3b85; }
+a:focus-visible { outline: 0.15rem solid #10467a; outline-offset: 0.15rem; }
+.masthead { border-bottom: 0.0625rem solid #e0dacd; padding-bottom: 1.1rem; margin-bottom: 1.5rem; }
+.site-name { margin: 0; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.02em; color: #7a6f5b; }
+.topic-label { margin: 1rem 0 0; font-size: 0.9rem; color: #7a6f5b; }
+h1 { margin: 0.15rem 0 0.35rem; font-size: 1.55rem; line-height: 1.25; }
+.dateline { margin: 0; color: #6d6455; font-size: 0.98rem; }
+.lede { margin: 0.9rem 0 0; color: #4a4438; }
+.nav { margin: 0 0 1.2rem; font-size: 0.98rem; }
+.nav a, .day-link a { display: inline-block; padding: 0.35rem 0; }
+.paper { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 1rem 1rem 1.2rem; margin: 0 0 1.5rem; }
+.paper-counter { margin: 0; font-size: 0.85rem; color: #8a7f6a; }
+.block-label { margin: 0.5rem 0 0.1rem; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; color: #8a7f6a; }
+h2 { margin: 0 0 0.6rem; font-size: 1.28rem; line-height: 1.3; }
+h3 { margin: 1.35rem 0 0.35rem; font-size: 1.02rem; line-height: 1.35; color: #33507a; }
+p { margin: 0 0 0.75rem; }
+.notice { border-left: 0.25rem solid #b8860b; background: #fff7e3; padding: 0.7rem 0.9rem; border-radius: 0.3rem; margin: 0 0 1.5rem; }
+.notice h2, .notice h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: #6a4a06; }
+.notice p:last-child { margin-bottom: 0; }
+.preprint { border-left: 0.25rem solid #a4551f; background: #fdf1e7; padding: 0.6rem 0.8rem; border-radius: 0.3rem; margin: 0 0 1rem; font-size: 0.97rem; }
+.motivation { font-weight: 700; color: #6a4a06; background: #fff7e3; padding: 0.5rem 0.7rem; border-radius: 0.3rem; margin: 0 0 0.6rem; }
+.reference { margin: 0.4rem 0 0; }
+.reference dt { font-weight: 700; font-size: 0.92rem; color: #6d6455; margin: 0.7rem 0 0; }
+.reference dd { margin: 0.1rem 0 0; }
+.reference a { overflow-wrap: anywhere; }
+.days { list-style: none; margin: 0; padding: 0; }
+.day { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 0.9rem 1rem 1rem; margin: 0 0 1.1rem; }
+.day-date { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.day-category { margin: 0.1rem 0 0.6rem; color: #6d6455; font-size: 0.95rem; }
+.day-titles { margin: 0 0 0.5rem; padding-left: 1.1rem; }
+.day-titles li { margin: 0 0 0.3rem; }
+.empty { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 1rem; }
+footer { border-top: 0.0625rem solid #e0dacd; margin-top: 2rem; padding-top: 1.1rem; font-size: 0.95rem; color: #5c5546; }
+footer h2 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+.degradations { margin: 0 0 1rem; padding-left: 1.1rem; }
+.degradations li { margin: 0 0 0.35rem; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14140f; color: #ebe6dc; }
+  a { color: #8fbdf0; }
+  a:visited { color: #c2a6e8; }
+  .paper, .day, .empty { background: #1e1e17; border-color: #34322a; }
+  .masthead, footer { border-color: #34322a; }
+  .site-name, .topic-label, .dateline, .paper-counter, .block-label, .day-category, footer { color: #a9a294; }
+  .lede { color: #c6c0b2; }
+  h3 { color: #9fc0ea; }
+  .notice { background: #2b2411; border-left-color: #d7a92e; }
+  .notice h2, .notice h3, .motivation { color: #f0d999; }
+  .motivation { background: #2b2411; }
+  .preprint { background: #2c1d13; border-left-color: #d08040; }
+}
+  .summary .lead { font-weight: 600; }
+
+  /* Category filter. No script anywhere on this page (§8), so the whole thing
+     is :checked plus a sibling selector. The radios stay in the accessibility
+     tree and remain focusable — clip them, never display:none them, or the
+     chips stop working from a keyboard. */
+  /* The usual visually-hidden recipe, minus the no-wrap declaration it normally
+     carries: this element has no text so it does not need one, and the 390px
+     guard reads any such declaration in the sheet as a block on body copy. */
+  .cat-input { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); clip-path: inset(50%); }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.4rem; }
+  .chip { display: inline-block; padding: 0.32rem 0.72rem; border-radius: 1.2rem;
+    border: 0.0625rem solid #e6e0d4; background: #ffffff; color: #4a4438;
+    font-size: 0.88rem; line-height: 1.3; cursor: pointer; }
+  .chip:hover { border-color: #b9ad95; }
+  .chip-count { color: #8a7f6a; font-size: 0.8rem; }
+  .cat-empty { display: none; margin: 0 0 1.4rem; color: #6d6455; }
+
+  /* Default: everything shows. Each chip then hides the days that are not its
+     own, and reveals its own empty note when it has none. */
+  #cat-all:checked ~ .cat-empty { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="nav"><a href="../index.html">Zpět na přehled všech dní</a></p>
+<header class="masthead">
+<p class="site-name">Research Desk</p>
+<p class="topic-label">Téma dne</p>
+<h1>Společnost, ekonomika a vzdělávání</h1>
+<p class="dateline"><time datetime="2026-12-01">1. prosince 2026</time></p>
+<p class="lede">Nové vědecké studie vysvětlené běžnými slovy.</p>
+</header>
+<main>
+<article class="paper" id="paper-1">
+<p class="paper-counter">Studie 1 z 5</p>
+<div class="summary"><p><span class="lead">Černošští teenageři v USA, kteří chodí do školy s menším podílem černošských spolužáků, hlásí častěji zkušenost s diskriminací.</span> O rok později se to u nich ukáže i v krvi. Mají mírně zvýšený dlouhodobý zánět (low-grade inflammation) — tedy trvalé slabé podráždění obranného systému těla, které bývá předstupněm srdečních a metabolických onemocnění. Vědci sledovali 306 dospívajících ve věku od 14 do 19 let, což odpovídá zhruba deseti školním třídám. Pocit osamělosti se složením školy nesouvisel, zato s pozdějším zánětem ano, i když slaběji.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Výzkumníci pracovali se vzorkem 306 černošských dospívajících z USA, z nichž necelé dvě třetiny tvořily dívky. Průměrný věk byl 17,6 roku, většina z nich tedy chodila do posledních ročníků střední školy. Účastníci dvakrát v odstupu jednoho roku vyplnili dotazníky. Odpovídali v nich, jak často zažívají diskriminaci a jak moc se cítí osamělí. Pokaždé také dali vzorek krve, v němž laboratoř měřila ukazatele mírného dlouhodobého zánětu. Údaj o tom, kolik černošských studentů chodí do dané školy, vzali vědci z databází amerického ministerstva školství.</p>
+<p>Ukázalo se, že čím méně černošských spolužáků kolem sebe student měl, tím častěji popisoval diskriminaci. Statistický ukazatel síly tohoto vztahu vyšel −0,15, což je slabá, ale zřetelná souvislost. S pocitem osamělosti naopak složení školy nesouviselo prakticky vůbec. Diskriminace pak předpovídala, že se zánětlivé ukazatele v krvi během následujícího roku zvýší. Podobně, ale méně spolehlivě, to platilo i pro osamělost. Oba tyto vztahy byly opět slabé, se silou 0,14. Jde tedy o tendenci patrnou napříč celou skupinou, ne o osud konkrétního jednotlivce.</p>
+<p>Autoři z toho vyvozují, že prostředí školy může nepřímo ovlivňovat zdraví. Ne tím, co se tam učí, ale tím, co tam dospívající zažívají od okolí.</p>
+<h3>Proč je to důležité</h3>
+<p>Naznačuje to, že sociální klima ve škole se neprojeví jen na náladě a známkách, ale může zanechat stopu i v tělesném zdraví. Pro učitele i rodiče je to důvod brát opakované vylučování nebo posměch vážně jako zdravotní téma.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Letian Huang, Edith Chen, Robin Hayen, Jungwon Kim, Veronica Passarelli, Phoebe H. Lam</dd>
+<dt>Časopis</dt>
+<dd>Health Psychology</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-01">1. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1037/hea0001624" rel="noreferrer">10.1037/hea0001624</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7165850568" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>PDF zdarma</dt>
+<dd><a href="https://doi.org/10.1037/hea0001624" rel="noreferrer">Otevřít PDF</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1037/hea0001624" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o pozorování zhruba tří set lidí po dobu jednoho roku, takže výsledek ukazuje souvislost, nikoli jistou příčinu, a zjištěné vztahy jsou slabé.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-2">
+<p class="paper-counter">Studie 2 z 5</p>
+<div class="summary"><p>Podíl dospělých Američanů, kteří uvedli, že je někdo během uplynulého roku sexuálně obtěžoval, se mezi lety 2018 a 2024 zdvojnásobil — z 10,7 % (tedy zhruba jeden člověk z deseti) na 24,3 % (zhruba jeden ze čtyř). Data pocházejí ze dvou průzkumů nazvaných #MeToo, do nichž se telefonicky i přes internet zapojilo dohromady 5293 dospělých. U žen stoupl podíl ze 14,3 % (přibližně jedna žena ze sedmi) na 31,8 % (zhruba každá třetí), u mužů z 6,7 % (zhruba jeden muž z patnácti) na 15,2 % (přibližně jeden ze sedmi). Autoři zdůrazňují, že čísla nemusí znamenat jen více obtěžování — část nárůstu může být tím, že lidé dnes o takové zkušenosti častěji mluví. Tak či tak platí, že větší povědomí a přísnější pravidla na pracovištích po hnutí #MeToo k poklesu nevedly.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Výzkumníci porovnali dvě vlny stejného průzkumu. V roce 2018 a znovu v roce 2024 oslovili dospělé obyvatele Spojených států telefonicky i přes internet, dohromady 5293 lidí, a mimo jiné se jich ptali, zda během posledního roku zažili sexuální obtěžování. Aby šlo obě vlny spravedlivě srovnat, přepočítali odpovědi s ohledem na složení vzorku — tedy na věk, pohlaví, vzdělání a další základní údaje. Po tomto přepočtu vyšlo, že lidé v roce 2024 uváděli obtěžování zhruba třikrát častěji než lidé v roce 2018. Odborně se takovému srovnání říká poměr šancí (odds ratio); zde vyšel 2,80, tedy téměř trojnásobná šance — jako kdyby tam, kde by v roce 2018 odpověděl kladně jeden člověk, odpověděli v roce 2024 skoro tři. Statistická nejistota tohoto odhadu sahá od 2,35 do 3,33, takže i při nejopatrnějším výkladu jde o více než dvojnásobek. Co to znamená, autoři nechávají otevřené. Buď obtěžování skutečně přibylo, nebo o něm lidé po hnutí #MeToo častěji mluví, případně obojí zároveň. Jisté je, že větší povědomí a lepší ochrana na pracovištích, o kterých hovoří dřívější výzkumy, se v těchto číslech jako pokles neprojevily. Autoři proto navrhují rozšířit ochranu i mimo pracoviště — na veřejná místa a na internet — a posílit mechanismy, které pachatele skutečně volají k odpovědnosti.</p>
+<h3>Proč je to důležité</h3>
+<p>Podle těchto dat se obtěžování netýká jen pracovišť a jen žen, a opatření zavedená po roce 2017 zatím výskyt nesnížila. To je podstatné pro každého, kdo ve škole nebo v zaměstnání řeší, jak takové chování předcházet a jak na ně reagovat.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Anita Raj, Clare Daniel, Priyanka Patel, Namratha Rao, Kuriath S. James</dd>
+<dt>Časopis</dt>
+<dd>PubMed</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-01">1. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.2105/ajph.2026.308577" rel="noreferrer">10.2105/ajph.2026.308577</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7170508015" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://pubmed.ncbi.nlm.nih.gov/42492041" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Průzkum stojí na tom, co lidé sami uvedli, takže nelze rozlišit, nakolik jde o skutečný nárůst obtěžování a nakolik o větší ochotu o něm mluvit; jde také o dvě časové vlny, ne o sledování stejných lidí v čase.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-3">
+<p class="paper-counter">Studie 3 z 5</p>
+<div class="summary"><p><span class="lead">Děti jsou mezi lidmi, kteří v USA přijdou o bydlení, zastoupené nadprůměrně často.</span> Výzkumný tým oslovil v jednom městském azylovém domě 125 pečujících osob a jejich děti ve věku kolem pěti let. Pečující vyplnili dotazníky a s dětmi plnili zadané společné úkoly. Lépe na tom psychicky byly děti, s nimiž rodič jednal vstřícněji a citlivěji, a také ty, které měly za sebou méně nahromaděných těžkostí. Dostupnost zdrojů v okolí, tedy bezpečí v sousedství a docházka do školky, se s psychickým stavem dětí nepojila.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Autoři vycházeli z přístupu, který u dětí v těžkých podmínkách hledá nejen problémy, ale i to, co je chrání. Zkoumaný vzorek tvořilo 125 pečujících osob a jejich děti v jednom azylovém domě pro lidi bez bydlení. Pečující byli v průměru necelých dvaatřicet let staří, v 84 procentech případů šlo o biologickou matku — tedy zhruba v pěti případech ze šesti. Děti byly v průměru pětileté. Černošských dětí byly ve vzorku zhruba tři pětiny, dětí dvou a více etnik asi pětina, dětí z původních amerických národů přibližně desetina a bílých dětí asi jedno z dvaceti. Psychický stav dětí měřil rozšířený dotazník silných stránek a obtíží (Strengths and Difficulties Questionnaire), který se ptá na chování, emoce a vztahy s vrstevníky. Kvalitu rodičovství výzkumníci posuzovali i přímo, ze společných úkolů rodiče s dítětem. Výsledky ukázaly dvě souvislosti. Děti se měly lépe tam, kde bylo rodičovství vřelejší a citlivější. A také tam, kde se v životě dítěte nasčítalo méně náročných zkušeností. Obě věci přitom působily nezávisle na sobě — dobré rodičovství tedy nevyrovnalo následky velkého množství těžkostí. Zdroje v okolí se k psychickému stavu dětí nevázaly vůbec. Autoři to vysvětlují tím, že ztráta bydlení vazby na okolí přetrhá, a tím roste váha toho, co má dítě nablízku: vlastní rodiny.</p>
+<h3>Proč je to důležité</h3>
+<p>Ukazuje to, kam v krizi bydlení směřovat podporu nejdřív: k samotným pečujícím, protože vztah s nimi zůstává dítěti i ve chvíli, kdy ztratí domov, školku i známé sousedství.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Hopewell R. Hodges, Alyssa R. Palmer, Fanita A. Tyrell, Kayla M. Nelson, Cara M. Lucke, Kathleen Francis a další</dd>
+<dt>Časopis</dt>
+<dd>Psychological Trauma Theory Research Practice and Policy</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-01">1. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1037/tra0002114" rel="noreferrer">10.1037/tra0002114</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7138035504" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1037/tra0002114" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o jednorázové měření na 125 rodinách z jediného azylového domu, takže výsledky ukazují jen souvislosti, nikoli to, co co způsobilo, a nemusí platit jinde.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-4">
+<p class="paper-counter">Studie 4 z 5</p>
+<div class="summary"><p>Lidé, kteří v sociálně-právní ochraně dětí denně pracují s týranými a zanedbávanými dětmi, si z té práce často odnášejí takzvaný sekundární traumatický stres — tedy obtíže podobné traumatu, které nezažili sami, ale vyslechli je od druhých. Američtí autoři se čtyři roky po sobě ptali pracovníků veřejných i soukromých organizací v jednom státě Středozápadu, co pro ně zaměstnavatel dělá a jak sami o sebe pečují. Ukázalo se, že tam, kde organizace cíleně posiluje odolnost svých lidí, dbá na jejich bezpečí a kde vedoucí podporují své týmy, zaměstnanci uvádějí víc druhů péče o sebe i častější péči o sebe. Souvislosti byly ve všech třech případech malé, ale konzistentní. Autoři z toho vyvozují, že péče o sebe není jen soukromá věc jednotlivce: hodně záleží na tom, jaké prostředí kolem něj organizace vytvoří.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Data vznikla z online dotazníku, který pracovníci vyplňovali každoročně od roku 2020 do roku 2023 v jednom státě amerického Středozápadu. Nešlo o dlouhodobé sledování stále týchž lidí, ale o opakovaný průřezový sběr — tedy momentku situace pořízenou pokaždé znovu, s částečně jinými respondenty. Dotazník měřil tři okruhy toho, co organizace dělá: aktivity posilující odolnost zaměstnanců, péči o jejich bezpečí a způsob, jakým se chová vedení. Péči o sebe autoři zjišťovali dvěma způsoby — kolika různým činnostem se člověk věnuje a jak často. Výsledky zpracovali statistickou metodou, která si poradí i s tím, že část lidí některé odpovědi vynechala.</p>
+<p>Všechny tři okruhy souvisely s péčí o sebe pozitivně. Sílu té souvislosti vyjadřují čísla, u nichž platí jednoduché pravidlo: čím vyšší hodnota, tím těsnější vazba, a nula by znamenala žádnou. U počtu různých činností vyšlo u všech tří okruhů shodně 0,04, tedy vazba slabá, ale stabilní. U četnosti péče o sebe byla o něco výraznější: 0,18 u aktivit posilujících odolnost, 0,16 u péče o bezpečí a 0,10 u chování vedoucích — nejsilněji se tedy s častější péčí o sebe pojilo to, když organizace odolnost svých lidí vědomě podporuje, nejslaběji samotný styl vedení. Všechny souvislosti byly statisticky spolehlivé, což znamená, že je nepravděpodobné, aby vznikly pouhou náhodou.</p>
+<h3>Proč je to důležité</h3>
+<p>Rada „pečujte o sebe&quot; padá na hlavu jednotlivce, ale tahle práce naznačuje, že hodně záleží na zaměstnavateli — a to platí i v dalších náročných profesích, třeba ve školství nebo zdravotnictví.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Shelby L. Clark, Brennan J. Miller, Becci A. Akin, Kristen Theile, Kate Whittenbury, Matthew Brooks a další</dd>
+<dt>Časopis</dt>
+<dd>Psychological Trauma Theory Research Practice and Policy</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-01">1. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1037/tra0002169" rel="noreferrer">10.1037/tra0002169</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7150886224" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>PDF zdarma</dt>
+<dd><a href="https://doi.org/10.1037/tra0002169" rel="noreferrer">Otevřít PDF</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1037/tra0002169" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o průzkumnou studii z jediného amerického státu, založenou na tom, co lidé sami o sobě uvedli, takže neukazuje, co je příčina a co následek — je možné, že lidé pečující o sebe si spíš všímají toho, co pro ně organizace dělá.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-5">
+<p class="paper-counter">Studie 5 z 5</p>
+<div class="summary"><p><span class="lead">Jestli někdo uvažuje o předmanželské smlouvě, nerozhoduje o tom jeho věk, vzdělání, víra ani to, jak je ve vztahu spokojený.</span> Rozhoduje hlavně to, co si o takových smlouvách myslí — třeba zda je považuje za neromantické. Vědci se ptali dvou skupin lidí z internetových panelů a v druhé studii navíc náhodně rozdělili účastníky: jedni si přečetli novinový článek o předmanželských smlouvách, druzí článek o něčem jiném. Ti, kdo se o smlouvách něco dozvěděli, k nim pak měli vstřícnější postoj a častěji uvažovali, že by ji sami uzavřeli. Jinými slovy: překážkou není povaha ani stav vztahu, ale to, že lidé o téhle možnosti nevědí, jak doopravdy funguje.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Předmanželská smlouva dopředu určí, jak se vypořádá majetek, kdyby manželství skončilo. Může tím usnadnit rozvod párům i jejich dětem, přesto ji uzavírá málokdo. Autoři chtěli zjistit, proč. V první studii oslovili lidi žijící ve vztahu z internetového vzorku — šest z deseti byly ženy, průměrný věk přibližně 30 let. Ptali se jich na ně samotné, na jejich vztah a na to, co si o předmanželských smlouvách myslí. Druhá studie to zopakovala na starším vzorku, kde byl průměrný věk necelých 44 let a mužů a žen bylo zhruba stejně. Navíc přidala pokus: počítač náhodně rozdělil účastníky na dvě skupiny. Jedna si přečetla novinový článek o předmanželských smlouvách, druhá článek o nesouvisejícím tématu. Výsledek byl v obou studiích podobný. Věk, vzdělání, religiozita, způsob, jakým se člověk váže na partnera, spokojenost ve vztahu ani jeho délka postoje k smlouvám téměř nevysvětlovaly. Zato přesvědčení o samotných smlouvách — například že jsou neromantické nebo že počítají s rozchodem — vysvětlovalo podstatně víc. A krátké přečtení jednoho článku stačilo na to, aby se názory posunuly příznivějším směrem. To je pro téma, o kterém se běžně nemluví, poměrně slabý zásah s měřitelným účinkem. Autoři z toho vyvozují, že pokud chce stát rozvody zjednodušit a zlevnit, má smysl lidem vysvětlovat, jak takové smlouvy fungují — nikoli cílit na konkrétní skupiny obyvatel.</p>
+<h3>Proč je to důležité</h3>
+<p>Rozvod bývá pro rodiny s dětmi finančně i citově vyčerpávající a předmanželská smlouva může spory zkrátit — tahle studie naznačuje, že hlavní překážkou je obyčejná neznalost, kterou lze odstranit srozumitelným vysvětlením.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Nicolyn H. Charlot, Samantha Joel, Claire Houston</dd>
+<dt>Časopis</dt>
+<dd>Law and Human Behavior</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-01">1. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1037/lhb0000598" rel="noreferrer">10.1037/lhb0000598</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7168173701" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1037/lhb0000598" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Oba vzorky pocházejí z internetových panelů v americkém prostředí s odlišným právem i zvyklostmi, pokus měřil jen posun postojů a úmyslů hned po přečtení článku — nikoli to, zda někdo smlouvu skutečně uzavřel.</dd>
+</dl>
+</article>
+</main>
+<footer>
+<p>Tyto stránky připravuje počítačový program z veřejně dostupných záznamů o studiích. Když je pro vás něco důležité, otevřete si původní studii a přečtěte si ji sami.</p>
+<p>Tato stránka vznikla 1. prosince 2026.</p>
+<p class="nav"><a href="../index.html">Zpět na přehled všech dní</a></p>
+</footer>
+</div>
+</body>
+</html>
