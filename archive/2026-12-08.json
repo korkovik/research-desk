@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-08",
+  "categoryKey": "physics-space-engineering",
+  "categoryLabel": "Fyzika, vesmír a technika",
+  "language": "cs",
+  "entries": [
+    {
+      "candidate": {
+        "id": "openalex:W7246744271",
+        "title": "A Generative Parametric Tool for Daylight Driven Early-Stage Design Decision Making",
+        "abstract": "Building design is an iterative process that requires balancing aesthetic quality and building performance, often necessitating multiple design iterations before an acceptable solution is achieved. Of the building performance criteria, access to adequate daylight has emerged as a key consideration given its role in supporting occupant wellbeing and improved workplace productivity (Woo et al., 2021). However, early-stage daylight assessment is often limited to Window to Wall Ratio (WWR), which does not account for factors such as sky condition, position, context, and daylight distribution within a space. This research addresses the challenge of integrating dynamic daylight performance into early-stage design decision-making through the development of a computational design exploration tool that generates design options based on daylight requirements. It uses spatial daylight autonomy (SDA) metric for simulation. SDA is a widely used, climate-based daylight metric. Developed using parametric modelling and a generative algorithm within a simplified box model, it enables performance-based design exportation. It allows users to explore different design options for window configurations and shading systems by defining fixed and flexible parameters and assessing them based on daylight performance goals. This research proposes a daylight driven design exploration framework that combines parametric modelling, generative design, and daylight simulation to generate, assess and optimize design alternatives. With rapid generation of design alternatives, the tool streamlines the design development process while enabling the integration of daylight performance from the early design stages. The framework achieves a minimum 50% reduction in design development time. This contributes to more informed decision-making while advancing research on daylight studies and its application in the real world.",
+        "date": "2026-12-07",
+        "url": "https://doi.org/10.24135/zmqxnm18",
+        "licence": "cc-by",
+        "source": "openalex",
+        "doi": "10.24135/zmqxnm18",
+        "openAlexId": "W7246744271",
+        "subfield": {
+          "id": "subfields/2215",
+          "name": "Building and Construction"
+        },
+        "field": {
+          "id": "fields/22",
+          "name": "Engineering"
+        },
+        "topic": {
+          "id": "T10121",
+          "name": "Building Energy and Comfort Optimization"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Deependra Pourel"
+        ],
+        "venue": "Rangahau Aranga AUT Graduate Review",
+        "indexedDate": "2026-12-07",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.6419,
+          "everydayRelevance": 0.9667,
+          "freshness": 0.9286,
+          "credibility": 0.745,
+          "total": 0.7989,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 0.25,
+            "q": 1,
+            "c": 0.7,
+            "t": 0,
+            "j": 0.1538
+          },
+          "everydayDomains": [
+            "weather",
+            "work",
+            "mind"
+          ],
+          "subfieldKey": "subfields/2215",
+          "evidence": [
+            "total 0.7989 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.64 = P 0.66 − 0.45×t 0.00 − 0.15×j 0.15",
+            "outcome verbs (v 0.75): reduction, improved, enables",
+            "recognisable subjects (s 0.25): buildings",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 0.70): −0.3 no outcome verb or recognisable subject in the title",
+            "jargon density (j 0.15): 4/260 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.97: 3 domain(s) — weather, work, mind",
+            "everyday terms (5): climate, workplace, productivity, wellbeing, decision making",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-07)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Rangahau Aranga AUT Graduate Review",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.24135/zmqxnm18)"
+      },
+      "summary": {
+        "souhrn": "Kolik denního světla bude v místnosti, se v raných fázích návrhu budovy odhaduje většinou jen z poměru plochy oken k ploše stěny. Takový údaj ale neřekne nic o tom, kam světlo v místnosti dopadne, jak je budova natočená ani jaké je v daném místě počasí. Autor práce proto sestavil nástroj, který na zjednodušeném „krabicovém\" modelu místnosti sám generuje varianty oken a stínění. Každou pak propočítá podle prostorové denní autonomie (anglicky spatial daylight autonomy) — tedy podle toho, na jak velké části podlahy je po většinu roku dost denního světla bez rozsvěcení. Vývoj návrhu tím podle autora trvá nejméně o polovinu kratší dobu: z každých dvou hodin ladění variant architekt zhruba jednu ušetří.",
+        "podrobneVysvetleni": "Nástroj stojí na třech dílech. Prvním je parametrický model — digitální model místnosti, v němž jsou rozměry oken, jejich počet nebo hloubka stínicích prvků zadané jako proměnné. Druhým je generativní algoritmus: počítač sám kombinuje hodnoty těchto proměnných a vytváří jednu variantu návrhu za druhou. Třetím je simulace denního světla. Architekt si předem určí, co je dané a neměnné, a co smí program měnit. Pak zadá cíl, kterého má návrh dosáhnout. Hodnocení probíhá podle prostorové denní autonomie. Ta patří mezi takzvaně klimatické ukazatele: nepočítá s jedním ideálním zataženým nebem, ale s celoročními daty o počasí v daném místě. Výsledkem je podíl podlahy, kde po dostatečnou část roku stačí denní světlo. Běžný postup vypadá jinak. Architekt navrhne variantu, pošle ji na posouzení, počká na výsledek a podle něj ji upraví. Takových kol bývá několik za sebou. Nový nástroj tyto kroky spojí a varianty generuje i vyhodnocuje naráz. Autor uvádí, že vývoj návrhu díky tomu zabere nejméně o polovinu kratší dobu — z každých dvou hodin práce se tedy zhruba jedna ušetří. Denní světlo se tak dostane do rozhodování hned na začátku. To je období, kdy jde tvar budovy a rozmístění oken měnit ještě levně, zatímco později už změny stojí hodně peněz.",
+        "procJeToDulezite": "Denní světlo ve třídách a kancelářích ovlivňuje, jak se v nich lidem pracuje a jak se cítí — a čím dřív se s ním při návrhu počítá, tím snáz a levněji se dá ovlivnit.",
+        "poznamkaKOmezenim": "Práce vyšla v univerzitním sborníku studentských textů a nástroj byl vyzkoušený jen na zjednodušeném modelu místnosti, takže údaj o poloviční úspoře času uvádí sám autor a neopírá se o porovnání na skutečných projektech."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_gloss:parametr",
+            "span": {
+              "start": 41,
+              "end": 53
+            },
+            "matchedText": "parametrický",
+            "messageCs": "Termín „parametr“ není v téže větě vysvětlen běžnými slovy. Doplňte vysvětlení (např. „…, tedy …“) nebo termín nepoužívejte.",
+            "detail": "jargon:no_gloss:parametr @ podrobneVysvetleni[41,53]: parametrický"
+          }
+        ],
+        "soft": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 39,
+              "end": 51
+            },
+            "matchedText": "e parametric",
+            "messageCs": "Text opisuje původní název článku („e parametric“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[39,51]: e parametric"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 188,
+              "end": 198
+            },
+            "matchedText": " generativ",
+            "messageCs": "Text opisuje původní název článku („ generativ“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[188,198]:  generativ"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_english_original:algoritmus",
+            "span": {
+              "start": 201,
+              "end": 211
+            },
+            "matchedText": "algoritmus",
+            "messageCs": "U termínu „algoritmus“ chybí při prvním použití anglický originál v závorce (např. „algoritmus (algorithm)“). Čtenář ten anglický výraz potká jinde (§2).",
+            "detail": "jargon:no_english_original:algoritmus @ podrobneVysvetleni[201,211]: algoritmus"
+          },
+          {
+            "block": "procJeToDulezite",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 0,
+              "end": 166
+            },
+            "matchedText": "Denní světlo ve třídách a kancelářích ovlivňuje, jak se v nich lidem pracuje a jak se cítí — a čím dřív se s ním při návrhu počítá, tím snáz a levněji se dá ovlivnit.",
+            "messageCs": "Tato věta má 33 slov a je moc dlouhá: „Denní světlo ve třídách a kancelářích ovlivňuje, jak se v nich lidem pracuje a …“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ procJeToDulezite[0,166]: Denní světlo ve třídách a kancelářích ovlivňuje, jak se v nich lidem pracuje a jak se cítí — a čím dřív se s ním při návrhu počítá, tím snáz a levněji se dá ovlivnit."
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7246024463",
+        "title": "Enhancing Walking Analysis Accuracy by Real-Time Tracking of the Femoral Head with Ultrasonography",
+        "abstract": "Gait analysis is an important tool for surgeons and therapists to assess neuromusculoskeletal and neurological disorders in children and adolescents and to improve their quality of life. Traditional gait analysis typically involves marker-based optical systems to biomechanically model limb movements by tracking skin markers and determining the joint centres. Unlike other joints, determining the hip joint centre (HJC) presents unique challenges due to overlying soft tissues and other artifacts. Approaches used to estimate HJC have included predictive and functional methods. These approaches are largely based on the anatomy of healthy adults or require large ranges of thigh movement, limiting their accuracy and feasibility, particularly in children and individuals with physical impairments. Errors associated with HJC estimation can culminate in inaccurate pelvis and knee dynamics (Kainz et al., 2015). An error of 30 mm in estimating HJC can cause 20% errors in hip joint moments (Stagni et al., 2000). In this study, to address these issues, I developed a method to improve the accuracy of HJC estimation using three-dimension free hand ultrasonography (3DUS). This method involved real-time monitoring of the femoral head during walking using deep neural network algorithms (DNN) and comparing to the Harrington method (Harrington et al., 2007). Harrington’s method estimated the HJC to be 19.46 mm more medial and 14.48 mm more anterior than the 3DUS-based measurement, resulting in an approximate 3° error in hip joint angles. In this presentation, I will discuss the importance of HJC estimation in gait analysis, the limitations of Harrington’s predictive approach, the restricted applicability of functional methods in individuals with physical impairments, and DNN-tracked 3DUS video of HJC during movement as a promising alternative for clinical and physiotherapy assessments.",
+        "date": "2026-12-07",
+        "url": "https://doi.org/10.24135/xn3cny80",
+        "licence": "cc-by",
+        "source": "openalex",
+        "doi": "10.24135/xn3cny80",
+        "openAlexId": "W7246024463",
+        "subfield": {
+          "id": "subfields/2204",
+          "name": "Biomedical Engineering"
+        },
+        "field": {
+          "id": "fields/22",
+          "name": "Engineering"
+        },
+        "topic": {
+          "id": "T11018",
+          "name": "Lower Extremity Biomechanics and Pathologies"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Kimia Samandar"
+        ],
+        "venue": "Rangahau Aranga AUT Graduate Review",
+        "indexedDate": "2026-12-07",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.7521,
+          "everydayRelevance": 0.6,
+          "freshness": 0.9286,
+          "credibility": 0.745,
+          "total": 0.7403,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 0.75,
+            "q": 1,
+            "c": 0.7,
+            "t": 0,
+            "j": 0.2527
+          },
+          "everydayDomains": [
+            "body",
+            "family"
+          ],
+          "subfieldKey": "subfields/2204",
+          "evidence": [
+            "total 0.7403 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.75 = P 0.79 − 0.45×t 0.00 − 0.15×j 0.25",
+            "outcome verbs (v 0.75): improves, causes, associated with",
+            "recognisable subjects (s 0.75): children, adolescents, adults",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 0.70): −0.3 no outcome verb or recognisable subject in the title",
+            "jargon density (j 0.25): 7/277 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.60: 2 domain(s) — body, family",
+            "everyday terms (2): walking, children",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-07)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Rangahau Aranga AUT Graduate Review",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.24135/xn3cny80)"
+      },
+      "summary": {
+        "souhrn": "Střed kyčelního kloubu se v rozborech chůze obvykle jen odhaduje — kloub leží příliš hluboko, než aby ho kamery viděly. Autor práce proto zkusil hlavici stehenní kosti sledovat přímo ultrazvukem během chůze a její polohu v obraze mu průběžně hledal naučený počítačový program. Proti ultrazvuku umístil běžně používaný Harringtonův vzorec střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) víc dopředu. V úhlech kyčle z toho vyšel rozdíl kolem tří stupňů, tedy drobná odchylka, která se ale přenáší do dalších výpočtů. Pro děti a pro lidi s omezenou hybností, u nichž dosavadní postupy selhávají nejčastěji, jde o slibnou alternativu.",
+        "podrobneVysvetleni": "Rozbor chůze (gait analysis) pomáhá lékařům a fyzioterapeutům posoudit, jak se dítě pohybuje. Na kůži se nalepí odrazné značky a kamery je snímají. Počítač z nich dopočítá, kde leží středy kloubů. U kotníku nebo kolena je kost blízko pod kůží. Kyčel ale leží hluboko, takže se její střed musí odhadovat. Jedna možnost je použít vzorce odvozené z rozměrů pánve zdravých dospělých; tomu se říká Harringtonova metoda. Druhá možnost je dopočítat střed z pohybů stehna do velkého rozsahu. Takové pohyby ale malé děti nebo lidé s omezenou hybností často nezvládnou. Autor proto sáhl po ultrazvuku vedeném v ruce (3D free-hand ultrasonography). Ten hlavici stehenní kosti ukáže přímo, i za pohybu. Její polohu v obraze vyhledával program naučený na snímcích (deep neural network). Výsledky obou přístupů se rozešly. Harringtonův vzorec posadil střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) dopředu. V úhlu kyčle to znamenalo rozdíl kolem tří stupňů, tedy malý, ale v měření dobře patrný posun. Starší práce navíc uvádí, že chyba tří centimetrů v určení středu kyčle vede zhruba k pětinové chybě ve vypočtených silách působících v kyčli. Pětina znamená jeden díl z pěti. Přímé sledování kosti by tedy mohlo rozbory chůze zpřesnit, a to právě u pacientů, u kterých dosavadní metody fungují nejhůř.",
+        "procJeToDulezite": "Z rozborů chůze vycházejí rozhodnutí o operaci či rehabilitaci u dětí s poruchami hybnosti, takže přesnější určení středu kyčle znamená spolehlivější podklad pro tato rozhodnutí.",
+        "poznamkaKOmezenim": "Jde o krátký příspěvek z univerzitního sborníku, který neuvádí, na kolika lidech měření proběhlo, takže zatím jde o předběžné srovnání dvou metod, ne o ověření v praxi."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_gloss:neuronova-sit",
+            "span": {
+              "start": 757,
+              "end": 771
+            },
+            "matchedText": "neural network",
+            "messageCs": "Termín „neuronová síť“ není v téže větě vysvětlen běžnými slovy. Doplňte vysvětlení (např. „…, tedy …“) nebo termín nepoužívejte.",
+            "detail": "jargon:no_gloss:neuronova-sit @ podrobneVysvetleni[757,771]: neural network"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1129,
+              "end": 1137
+            },
+            "matchedText": "pětinové",
+            "messageCs": "Číslo „pětinové“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „pětinové — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1129,1137]: pětinové"
+          }
+        ],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 277,
+              "end": 452
+            },
+            "matchedText": "Proti ultrazvuku umístil běžně používaný Harringtonův vzorec střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) víc dopředu.",
+            "messageCs": "Tato věta má 31 slov a je moc dlouhá: „Proti ultrazvuku umístil běžně používaný Harringtonův vzorec střed kyčle o nece…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[277,452]: Proti ultrazvuku umístil běžně používaný Harringtonův vzorec střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) víc dopředu."
+          },
+          {
+            "block": "souhrn",
+            "rule": "hype",
+            "ruleId": "hype:slibn",
+            "span": {
+              "start": 664,
+              "end": 671
+            },
+            "matchedText": "slibnou",
+            "messageCs": "Slovo „slibnou“ zbytečně přehání (pravidlo §2). Zvažte střízlivější formulaci, nebo doplňte konkrétní číslo či příklad.",
+            "detail": "hype:slibn @ souhrn[664,671]: slibnou"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7242641681",
+        "title": "Economical enhancement of the mechanical properties of high-performance foam concrete: rheology and hydration perspectives",
+        "abstract": "High-performance foam concrete (H-FC) offers an effective solution to the insufficient frost resistance exhibited by the lining plates of drainage channels in cold regions. However, H-FC also has the disadvantages of inadequate mechanical strength and a high rate of water absorption, fundamentally due to the uneven distribution of internal pores and insufficient compactness of the pore walls. In this work, ground granulated blast-furnace slag (GGBS) was used as an auxiliary cementitious material to improve the performance H-FC in a straightforward and cost-effective manner. The main focus of the research was on optimisation of the rheological properties of cement paste using GGBS and its influence on the hydration of the paste. Ultimately, H-FC with uniform pores, high sphericity and dense pore walls was obtained. Compared with the control, the compressive strength of the H-FC doped with 20% GGBS increased by 22.3% and the water absorption rate decreased by 27.7%. The paper reveals the intrinsic mechanism by which GGBS enhances the thixotropy of the slurry, improves the stability of water-based foams during slurry mixing and the phased process after mixing, and optimises the pore structure of H-FC.",
+        "date": "2026-12-07",
+        "url": "https://doi.org/10.1680/jadcr.25.00185",
+        "licence": null,
+        "source": "openalex",
+        "doi": "10.1680/jadcr.25.00185",
+        "openAlexId": "W7242641681",
+        "subfield": {
+          "id": "subfields/2205",
+          "name": "Civil and Structural Engineering"
+        },
+        "field": {
+          "id": "fields/22",
+          "name": "Engineering"
+        },
+        "topic": {
+          "id": "T10033",
+          "name": "Concrete and Cement Materials Research"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": false,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Zhengyu Yu",
+          "Shuo Lu",
+          "Yanli Su",
+          "Yifan Zhang",
+          "Kang Wang",
+          "Piqi Zhao",
+          "Chen Liang",
+          "Zhou Yihong"
+        ],
+        "venue": "Advances in Cement Research",
+        "indexedDate": "2026-12-05",
+        "referencedWorksCount": 31,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.5782,
+          "everydayRelevance": 0.9333,
+          "freshness": 0.9286,
+          "credibility": 0.605,
+          "total": 0.7444,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 0,
+            "q": 1,
+            "c": 0.7,
+            "t": 0,
+            "j": 0.1622
+          },
+          "everydayDomains": [
+            "money",
+            "work",
+            "mind"
+          ],
+          "subfieldKey": "subfields/2205",
+          "evidence": [
+            "total 0.7444 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.58 = P 0.60 − 0.45×t 0.00 − 0.15×j 0.16",
+            "outcome verbs (v 0.75): increased, improves, decreased",
+            "recognisable subjects (s 0.00): none",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 0.70): −0.3 no outcome verb or recognisable subject in the title",
+            "jargon density (j 0.16): 3/185 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.93: 3 domain(s) — money, work, mind",
+            "everyday terms (4): cost, costs, work, focus",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-07)",
+            "credibility 0.61 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 0.30 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Advances in Cement Research",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 0.30: closed or bronze — the reader cannot follow the link and read it",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Pěnobeton je lehký beton plný drobných bublinek. Hodí se na obklady odvodňovacích kanálů v chladných oblastech, protože dobře odolává mrazu. Má ale dvě slabiny: malou pevnost a to, že hodně nasává vodu. Čínští autoři do směsi přidali mletou granulovanou vysokopecní strusku (anglicky GGBS), tedy levný odpad z výroby železa. Při náhradě 20 % cementu struskou vzrostla pevnost v tlaku o 22,3 %, tedy zhruba o pětinu, a nasákavost klesla o 27,7 %, tedy přibližně o čtvrtinu.",
+        "podrobneVysvetleni": "Vlastnosti pěnobetonu stojí a padají s bublinkami. Když jsou nerovnoměrně velké a stěny mezi nimi řídké, materiál se snadno rozdrtí a saje vodu jako houba. Voda v pórech pak na mrazu zmrzne a materiál trhá. Autoři se proto zaměřili na tekutost čerstvé cementové kaše. Část cementu nahradili mletou vysokopecní struskou, což je jemně semletý vedlejší produkt z vysokých pecí. Sledovali, jak se kaše chová při míchání i po něm, a jak probíhá tuhnutí.\n\nStruska podle nich zvýšila takzvanou tixotropii kaše. To znamená, že směs při míchání teče, ale v klidu rychle zhoustne. Bublinky pěny se v takové kaši nestihnou slít dohromady ani vyplavat nahoru. Výsledkem jsou póry rovnoměrné velikosti, kulatého tvaru a s hutnými stěnami mezi nimi.\n\nČísla to potvrzují. Při náhradě pětiny cementu struskou stoupla pevnost v tlaku o 22,3 % oproti srovnávací směsi. To je zhruba o pětinu víc. Nasákavost klesla o 27,7 %, tedy materiál nasaje asi o čtvrtinu méně vody než dřív.\n\nZajímavé je, že zlepšení nepřineslo nic drahého. Struska je levnější než cement a běžně se jí část cementu nahrazuje. Navíc její výroba nezatěžuje ovzduší tolik jako pálení cementového slínku.",
+        "procJeToDulezite": "Odvodňovací kanály a podobné stavby v chladných krajích praskají hlavně proto, že do materiálu zateče voda a ta pak zmrzne. Levná přísada z hutního odpadu tady prodlužuje životnost stavby a zároveň snižuje spotřebu cementu.",
+        "poznamkaKOmezenim": "Jde o laboratorní měření na vzorcích, ne o roky sledovaný skutečný kanál, a všechny údaje platí pro konkrétní použitou směs a jeden typ strusky."
+      },
+      "verification": null,
+      "checks": {
+        "ok": true,
+        "status": "pass",
+        "hard": [],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 325,
+              "end": 472
+            },
+            "matchedText": "Při náhradě 20 % cementu struskou vzrostla pevnost v tlaku o 22,3 %, tedy zhruba o pětinu, a nasákavost klesla o 27,7 %, tedy přibližně o čtvrtinu.",
+            "messageCs": "Tato věta má 26 slov a je moc dlouhá: „Při náhradě 20 % cementu struskou vzrostla pevnost v tlaku o 22,3 %, tedy zhrub…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[325,472]: Při náhradě 20 % cementu struskou vzrostla pevnost v tlaku o 22,3 %, tedy zhruba o pětinu, a nasákavost klesla o 27,7 %, tedy přibližně o čtvrtinu."
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7246472586",
+        "title": "Association of All-Driver and Young-Driver Cellphone Bans With Adolescent Fatal Crash Risk",
+        "abstract": "BACKGROUND Cellphone-related distracted driving is a traffic safety hazard among teenagers. As of January 2026, 32 US states had enacted young-driver complete cellphone bans, and 49 had enacted all-driver texting or handheld cellphone bans. However, evidence on their associations with fatal crashes among teenage drivers remains limited. METHODS We conducted a longitudinal ecological panel analysis of fatal crash rates by state, year, and quarter across all 50 US states from 1999 to 2022. Population-based adjusted rate ratios (aRRs) and 95% CIs were estimated comparing state cellphone law environments defined by combinations of all-driver and young-driver cellphone bans. RESULTS Among 36 418 fatal crashes involving drivers aged 16 to 17 years, approximately 40% involved 16-year-old drivers, and two-thirds involved male drivers. Among 17-year-olds, relative to states with an all-driver texting-only ban and no young-driver cellphone ban, all-driver handheld cellphone bans were associated with lower fatal crash rates both without (aRR, 0.76; 95% CI, 0.65–0.88) and with (aRR, 0.87; 95% CI, 0.77–0.98) a young-driver cellphone ban. States with an all-driver texting-only ban and a young-driver cellphone ban also had modestly lower fatal crash rates (aRR, 0.91; 95% CI, 0.84–0.99). CONCLUSIONS Comprehensive all-driver handheld cellphone bans were associated with lower fatal crash rates among teenage drivers regardless of presence of a young-driver cellphone ban. Adoption and enforcement of comprehensive handheld bans may help reduce preventable deaths among young drivers.",
+        "date": "2026-12-07",
+        "url": "https://doi.org/10.1542/peds.2026-076917",
+        "licence": null,
+        "source": "openalex",
+        "doi": "10.1542/peds.2026-076917",
+        "openAlexId": "W7246472586",
+        "subfield": {
+          "id": "subfields/2213",
+          "name": "Safety, Risk, Reliability and Quality"
+        },
+        "field": {
+          "id": "fields/22",
+          "name": "Engineering"
+        },
+        "topic": {
+          "id": "T10370",
+          "name": "Traffic and Road Safety"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": false,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Motao Zhu",
+          "Marco Benedetti",
+          "Alexander Evans",
+          "Cara Hamann",
+          "Jingzhen Yang",
+          "Gary A. Smith"
+        ],
+        "venue": "PEDIATRICS",
+        "indexedDate": "2026-12-07",
+        "referencedWorksCount": 20,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.8863,
+          "everydayRelevance": 0.4,
+          "freshness": 0.9286,
+          "credibility": 0.605,
+          "total": 0.7184,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.1747
+          },
+          "everydayDomains": [
+            "transport"
+          ],
+          "subfieldKey": "subfields/2213",
+          "evidence": [
+            "total 0.7184 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.89 = P 0.91 − 0.45×t 0.00 − 0.15×j 0.17",
+            "outcome verbs (v 0.75): reduces, lowers, associated with",
+            "recognisable subjects (s 1.00): adolescents (title, ×2), teenagers, drivers (title, ×2)",
+            "quantified effect (q 1): percentage, 95% CI",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.17): 4/229 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.40: 1 domain(s) — transport",
+            "everyday terms (4): driving, driver, traffic, crash",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-07)",
+            "credibility 0.61 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 0.30 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in PEDIATRICS",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 0.30: closed or bronze — the reader cannot follow the link and read it",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.1542/peds.2026-076917)"
+      },
+      "summary": {
+        "souhrn": "Zákazy telefonování za volantem, které platí pro všechny řidiče a zakazují držet telefon v ruce, se v USA pojí s nižším počtem smrtelných nehod dospívajících řidičů. Vědci prošli údaje o 36 418 smrtelných nehodách, u nichž řídil šestnácti- nebo sedmnáctiletý člověk, a to ve všech padesáti státech USA mezi lety 1999 a 2022. Ve státech s plošným zákazem telefonu v ruce byla u sedmnáctiletých řidičů míra smrtelných nehod zhruba o čtvrtinu nižší než ve státech, které zakazovaly jen psaní zpráv. Zajímavé je, že samotný zákaz mířený pouze na mladé řidiče přinesl rozdíl mnohem menší — asi devět procent. Jinými slovy: pravidlo, které platí pro všechny, se zdá být pro bezpečnost mladých řidičů účinnější než pravidlo šité na míru jen jim.",
+        "podrobneVysvetleni": "Autoři použili takzvanou ekologickou panelovou analýzu — porovnávali celé státy mezi sebou podle toho, jaké zákony v daném roce a čtvrtletí platily, a sledovali, kolik smrtelných nehod na počet obyvatel v nich připadlo na řidiče ve věku 16 a 17 let. Dohromady šlo o 36 418 smrtelných nehod; asi čtyři z deseti měl za volantem šestnáctiletý řidič a dvě třetiny připadaly na chlapce. Jako srovnávací skupina posloužily státy, kde platil pouze zákaz psaní textových zpráv za jízdy a žádné zvláštní omezení pro mladé řidiče. Proti nim měly státy s plošným zákazem držení telefonu v ruce u sedmnáctiletých řidičů míru smrtelných nehod nižší o 24 % (tedy zhruba o čtvrtinu) tam, kde zvláštní zákaz pro mladé neplatil, a o 13 % (asi o jednu osminu) tam, kde platil. Kombinace zákazu psaní zpráv se zákazem pro mladé řidiče znamenala pokles jen o 9 %, tedy zhruba o jednu nehodu z jedenácti. U šestnáctiletých řidičů autoři takto jasný rozdíl nepopisují. Vysvětlení se nabízí celkem prosté: zákaz, který se týká všech, se dá lépe vymáhat — policista pozná telefon v ruce, ale těžko pozná věk řidiče — a zároveň mění chování dospělých, které dospívající kolem sebe vidí.",
+        "procJeToDulezite": "Dopravní nehody patří mezi nejčastější příčiny úmrtí dospívajících a tahle práce naznačuje, která pravidla s tím mají co do činění a která méně. Pro rodiče i školy je to zároveň konkrétní argument v rozhovoru s mladým řidičem o telefonu za volantem.",
+        "poznamkaKOmezenim": "Jde o srovnání celých států, ne jednotlivých řidičů, takže studie ukazuje souvislost, nikoli prokázanou příčinu — do rozdílů mohly promluvit i jiné změny v dopravě či v zákonech a výsledky pocházejí z amerického prostředí."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 521,
+              "end": 758
+            },
+            "matchedText": "Proti nim měly státy s plošným zákazem držení telefonu v ruce u sedmnáctiletých řidičů míru smrtelných nehod nižší o 24 % (tedy zhruba o čtvrtinu) tam, kde zvláštní zákaz pro mladé neplatil, a o 13 % (asi o jednu osminu) tam, kde platil.",
+            "messageCs": "Tato věta má 41 slov a je moc dlouhá: „Proti nim měly státy s plošným zákazem držení telefonu v ruce u sedmnáctiletých…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ podrobneVysvetleni[521,758]: Proti nim měly státy s plošným zákazem držení telefonu v ruce u sedmnáctiletých řidičů míru smrtelných nehod nižší o 24 % (tedy zhruba o čtvrtinu) tam, kde zvláštní zákaz pro mladé neplatil, a o 13 % (asi o jednu osminu) tam, kde platil."
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=24.79",
+            "messageCs": "Věty jsou v průměru moc dlouhé (24,8 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=24.79"
+          }
+        ],
+        "soft": [
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R3",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "longSentenceCount=3",
+            "messageCs": "Počet vět delších než 30 slov: 3. Zkraťte je na dvě kratší věty.",
+            "detail": "readability:R3 @ all[0,0]: longSentenceCount=3"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R9",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "compositeIndex=46.0",
+            "messageCs": "Text se celkově čte těžko (index 46 ze 100). Zkraťte věty a nahraďte odborná slova běžnými.",
+            "detail": "readability:R9 @ all[0,0]: compositeIndex=46.0"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7246745967",
+        "title": "Application of Image Photoplethysmography Technique in Contactless Heart Rate Monitoring: A State-of-the-Art Review and Proposal for Deployment in the Future in Vietnam",
+        "abstract": "Monitoring physiological parameters such as heart rate plays a crucial role in diagnosing and treating heart diseases in the early stage because heart rates convey useful information about the cardiovascular system (Chen et al., 2018). In Vietnam’s metropolitan hospitals, patients face long wait times for heart rate and blood pressure measurements before they can meet with doctors. This leads to longer overall waiting times and increases the risk of infectious diseases such as COVID-19 and skin diseases. In recent years, the application of video-based contactless heart rate measurement has attracted particular attention from researchers worldwide. The reason for this is that it is convenient for patients and clinical staff (Nguyen et al., 2026) . Moreover, it helps reduce operating and maintenance costs. Some recent studies have applied new optimal algorithms to address the technique’s drawbacks, such as subject motion artifacts and ambient lighting variations, to enhance accuracy. Another notable finding is that, based on the previous outcomes, the researchers successfully developed a model that can measure remote heart rates for multiple people in a video (Wang et al., 2019). This allows for measuring heart rates for a minimum of four people at once. Video heart rate measurements can help reduce waiting times for other patients, signal processing times, and operational costs. This research presents a comprehensive review of contactless heart rate monitoring using the iPPG technique. Based on a PRISMA-guided review of 111 related articles from reputable journals and conference proceedings, my research identifies the limitations of previous studies, proposes research opportunities, and outlines how to deploy study outcomes in real-world scenarios. In this presentation, I will analyse the advantages of the iPPG technique and propose potential application for future development of contact-free heart rate monitoring in Vietnam.",
+        "date": "2026-12-07",
+        "url": "https://doi.org/10.24135/pxp4aq92",
+        "licence": "cc-by",
+        "source": "openalex",
+        "doi": "10.24135/pxp4aq92",
+        "openAlexId": "W7246745967",
+        "subfield": {
+          "id": "subfields/2204",
+          "name": "Biomedical Engineering"
+        },
+        "field": {
+          "id": "fields/22",
+          "name": "Engineering"
+        },
+        "topic": {
+          "id": "T11196",
+          "name": "Non-Invasive Vital Sign Monitoring"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Christina Hong Thuy Nguyen"
+        ],
+        "venue": "Rangahau Aranga AUT Graduate Review",
+        "indexedDate": "2026-12-07",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.412,
+          "everydayRelevance": 1,
+          "freshness": 0.9286,
+          "credibility": 0.745,
+          "total": 0.7163,
+          "explainDetail": {
+            "v": 0.5,
+            "s": 0.75,
+            "q": 0,
+            "c": 0.3,
+            "t": 0,
+            "j": 0.0697
+          },
+          "everydayDomains": [
+            "health",
+            "money",
+            "mind"
+          ],
+          "subfieldKey": "subfields/2204",
+          "evidence": [
+            "total 0.7163 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.41 = P 0.42 − 0.45×t 0.00 − 0.15×j 0.07",
+            "outcome verbs (v 0.50): reduces, increases",
+            "recognisable subjects (s 0.75): patients, subjects, hospitals",
+            "quantified effect (q 0): the abstract states no number",
+            "title concreteness (c 0.30): −0.3 no outcome verb or recognisable subject in the title; −0.2 title is 22 words; −0.2 2 technical strings in the title",
+            "jargon density (j 0.07): 2/287 abstract tokens are long or alphanumeric",
+            "everyday relevance 1.00: 3 domain(s) — health, money, mind",
+            "everyday terms (9): patient, patients, disease, covid, blood pressure, hospital, cost, costs, attention",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-07)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Rangahau Aranga AUT Graduate Review",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.24135/pxp4aq92)"
+      },
+      "summary": {
+        "souhrn": "Tep se dá změřit i bez dotyku — stačí obyčejná kamera. Technika zvaná obrazová fotopletysmografie (anglicky image photoplethysmography, zkráceně iPPG) sleduje drobné změny barvy obličeje, které vznikají s každým úderem srdce. Autor prošel odbornou literaturu k tématu a shrnul, co už metoda umí a kde zatím selhává: největší potíže dělá pohyb snímaného člověka a měnící se osvětlení. Jedna z citovaných prací ukázala model, který dokáže měřit tep několika lidem ve videu najednou, nejméně čtyřem. Práce z toho vyvozuje návrh pro vietnamské nemocnice, kde pacienti dlouho čekají na změření tepu a tlaku.",
+        "podrobneVysvetleni": "Princip je jednoduchý. Při každém úderu srdce se do cév v obličeji nažene trocha krve navíc a kůže na okamžik nepatrně změní odstín. Oko to nepostřehne, kamera ano. Software tyto změny v barvě obrazu vyhodnotí a spočítá z nich tepovou frekvenci — bez elektrod, manžety a bez dotyku. Autor nesbíral vlastní data. Prošel odbornou literaturu podle postupu PRISMA, tedy podle předem daných pravidel pro vyhledávání a třídění studií, aby výběr nebyl náhodný. Do přehledu zahrnul 111 článků z odborných časopisů a konferencí, tedy několik set stran textu, a hledal v nich opakující se slabiny. Dvě vystupují nejvíc: když se snímaný člověk hýbe, signál se rozpadá, a podobně mu škodí měnící se světlo v místnosti. Novější práce se to snaží řešit lepšími výpočetními postupy — tedy přesnějšími návody, podle kterých program obraz zpracovává. Jedna citovaná studie zvládla měřit tep nejméně čtyřem lidem ve videu zároveň. Praktická část textu je návrh, ne hotové řešení. Ve vietnamských nemocnicích ve velkých městech pacienti dlouho čekají na změření tepu a tlaku, než se dostanou k lékaři. Fronty se tím protahují a roste riziko nákazy, například covidem nebo kožními chorobami. Bezdotykové měření z kamery by podle autora mohlo čekání i provozní náklady snížit. Zda to tak dopadne, se teprve ukáže.",
+        "procJeToDulezite": "Běžná kamera by mohla v čekárnách, ordinacích i doma nahradit část přístrojů, které dnes musíte mít přilepené na těle — a to je zajímavé všude, kde se čeká ve frontě nebo kde je dotyk nepříjemný či rizikový.",
+        "poznamkaKOmezenim": "Jde o přehled cizích studií doplněný o návrh, nikoli o vlastní měření nebo ověření v nemocnici, a samotná technika zatím spolehlivě nefunguje při pohybu a měnícím se osvětlení."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "procJeToDulezite",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 0,
+              "end": 207
+            },
+            "matchedText": "Běžná kamera by mohla v čekárnách, ordinacích i doma nahradit část přístrojů, které dnes musíte mít přilepené na těle — a to je zajímavé všude, kde se čeká ve frontě nebo kde je dotyk nepříjemný či rizikový.",
+            "messageCs": "Tato věta má 36 slov a je moc dlouhá: „Běžná kamera by mohla v čekárnách, ordinacích i doma nahradit část přístrojů, k…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ procJeToDulezite[0,207]: Běžná kamera by mohla v čekárnách, ordinacích i doma nahradit část přístrojů, které dnes musíte mít přilepené na těle — a to je zajímavé všude, kde se čeká ve frontě nebo kde je dotyk nepříjemný či rizikový."
+          }
+        ],
+        "soft": [
+          {
+            "block": "souhrn",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 528,
+              "end": 536
+            },
+            "matchedText": " vietnam",
+            "messageCs": "Text opisuje původní název článku („ vietnam“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ souhrn[528,536]:  vietnam"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 964,
+              "end": 972
+            },
+            "matchedText": " vietnam",
+            "messageCs": "Text opisuje původní název článku („ vietnam“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[964,972]:  vietnam"
+          }
+        ]
+      }
+    }
+  ],
+  "shortfall": null,
+  "degradations": [],
+  "generatedAt": "2026-12-08T05:29:16.052Z",
+  "generatedOn": "2026-12-08",
+  "schemaVersion": 1
+}

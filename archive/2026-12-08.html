@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Fyzika, vesmír a technika – 8. prosince 2026 – Research Desk</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fbfaf7;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  /* Long DOIs and URLs must wrap instead of pushing the page sideways. */
+  overflow-wrap: break-word;
+}
+.wrap { max-width: 38rem; margin: 0 auto; padding: 1.4rem 1.1rem 3rem; }
+a { color: #10467a; }
+a:visited { color: #5a3b85; }
+a:focus-visible { outline: 0.15rem solid #10467a; outline-offset: 0.15rem; }
+.masthead { border-bottom: 0.0625rem solid #e0dacd; padding-bottom: 1.1rem; margin-bottom: 1.5rem; }
+.site-name { margin: 0; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.02em; color: #7a6f5b; }
+.topic-label { margin: 1rem 0 0; font-size: 0.9rem; color: #7a6f5b; }
+h1 { margin: 0.15rem 0 0.35rem; font-size: 1.55rem; line-height: 1.25; }
+.dateline { margin: 0; color: #6d6455; font-size: 0.98rem; }
+.lede { margin: 0.9rem 0 0; color: #4a4438; }
+.nav { margin: 0 0 1.2rem; font-size: 0.98rem; }
+.nav a, .day-link a { display: inline-block; padding: 0.35rem 0; }
+.paper { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 1rem 1rem 1.2rem; margin: 0 0 1.5rem; }
+.paper-counter { margin: 0; font-size: 0.85rem; color: #8a7f6a; }
+.block-label { margin: 0.5rem 0 0.1rem; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; color: #8a7f6a; }
+h2 { margin: 0 0 0.6rem; font-size: 1.28rem; line-height: 1.3; }
+h3 { margin: 1.35rem 0 0.35rem; font-size: 1.02rem; line-height: 1.35; color: #33507a; }
+p { margin: 0 0 0.75rem; }
+.notice { border-left: 0.25rem solid #b8860b; background: #fff7e3; padding: 0.7rem 0.9rem; border-radius: 0.3rem; margin: 0 0 1.5rem; }
+.notice h2, .notice h3 { margin: 0 0 0.35rem; font-size: 1.05rem; color: #6a4a06; }
+.notice p:last-child { margin-bottom: 0; }
+.preprint { border-left: 0.25rem solid #a4551f; background: #fdf1e7; padding: 0.6rem 0.8rem; border-radius: 0.3rem; margin: 0 0 1rem; font-size: 0.97rem; }
+.motivation { font-weight: 700; color: #6a4a06; background: #fff7e3; padding: 0.5rem 0.7rem; border-radius: 0.3rem; margin: 0 0 0.6rem; }
+.reference { margin: 0.4rem 0 0; }
+.reference dt { font-weight: 700; font-size: 0.92rem; color: #6d6455; margin: 0.7rem 0 0; }
+.reference dd { margin: 0.1rem 0 0; }
+.reference a { overflow-wrap: anywhere; }
+.days { list-style: none; margin: 0; padding: 0; }
+.day { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 0.9rem 1rem 1rem; margin: 0 0 1.1rem; }
+.day-date { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.day-category { margin: 0.1rem 0 0.6rem; color: #6d6455; font-size: 0.95rem; }
+.day-titles { margin: 0 0 0.5rem; padding-left: 1.1rem; }
+.day-titles li { margin: 0 0 0.3rem; }
+.empty { background: #ffffff; border: 0.0625rem solid #e6e0d4; border-radius: 0.6rem; padding: 1rem; }
+footer { border-top: 0.0625rem solid #e0dacd; margin-top: 2rem; padding-top: 1.1rem; font-size: 0.95rem; color: #5c5546; }
+footer h2 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+.degradations { margin: 0 0 1rem; padding-left: 1.1rem; }
+.degradations li { margin: 0 0 0.35rem; }
+@media (prefers-color-scheme: dark) {
+  body { background: #14140f; color: #ebe6dc; }
+  a { color: #8fbdf0; }
+  a:visited { color: #c2a6e8; }
+  .paper, .day, .empty { background: #1e1e17; border-color: #34322a; }
+  .masthead, footer { border-color: #34322a; }
+  .site-name, .topic-label, .dateline, .paper-counter, .block-label, .day-category, footer { color: #a9a294; }
+  .lede { color: #c6c0b2; }
+  h3 { color: #9fc0ea; }
+  .notice { background: #2b2411; border-left-color: #d7a92e; }
+  .notice h2, .notice h3, .motivation { color: #f0d999; }
+  .motivation { background: #2b2411; }
+  .preprint { background: #2c1d13; border-left-color: #d08040; }
+}
+  .summary .lead { font-weight: 600; }
+
+  /* Category filter. No script anywhere on this page (§8), so the whole thing
+     is :checked plus a sibling selector. The radios stay in the accessibility
+     tree and remain focusable — clip them, never display:none them, or the
+     chips stop working from a keyboard. */
+  /* The usual visually-hidden recipe, minus the no-wrap declaration it normally
+     carries: this element has no text so it does not need one, and the 390px
+     guard reads any such declaration in the sheet as a block on body copy. */
+  .cat-input { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); clip-path: inset(50%); }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.4rem; }
+  .chip { display: inline-block; padding: 0.32rem 0.72rem; border-radius: 1.2rem;
+    border: 0.0625rem solid #e6e0d4; background: #ffffff; color: #4a4438;
+    font-size: 0.88rem; line-height: 1.3; cursor: pointer; }
+  .chip:hover { border-color: #b9ad95; }
+  .chip-count { color: #8a7f6a; font-size: 0.8rem; }
+  .cat-empty { display: none; margin: 0 0 1.4rem; color: #6d6455; }
+
+  /* Default: everything shows. Each chip then hides the days that are not its
+     own, and reveals its own empty note when it has none. */
+  #cat-all:checked ~ .cat-empty { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="nav"><a href="../index.html">Zpět na přehled všech dní</a></p>
+<header class="masthead">
+<p class="site-name">Research Desk</p>
+<p class="topic-label">Téma dne</p>
+<h1>Fyzika, vesmír a technika</h1>
+<p class="dateline"><time datetime="2026-12-08">8. prosince 2026</time></p>
+<p class="lede">Nové vědecké studie vysvětlené běžnými slovy.</p>
+</header>
+<main>
+<article class="paper" id="paper-1">
+<p class="paper-counter">Studie 1 z 5</p>
+<div class="summary"><p><span class="lead">Kolik denního světla bude v místnosti, se v raných fázích návrhu budovy odhaduje většinou jen z poměru plochy oken k ploše stěny.</span> Takový údaj ale neřekne nic o tom, kam světlo v místnosti dopadne, jak je budova natočená ani jaké je v daném místě počasí. Autor práce proto sestavil nástroj, který na zjednodušeném „krabicovém&quot; modelu místnosti sám generuje varianty oken a stínění. Každou pak propočítá podle prostorové denní autonomie (anglicky spatial daylight autonomy) — tedy podle toho, na jak velké části podlahy je po většinu roku dost denního světla bez rozsvěcení. Vývoj návrhu tím podle autora trvá nejméně o polovinu kratší dobu: z každých dvou hodin ladění variant architekt zhruba jednu ušetří.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Nástroj stojí na třech dílech. Prvním je parametrický model — digitální model místnosti, v němž jsou rozměry oken, jejich počet nebo hloubka stínicích prvků zadané jako proměnné. Druhým je generativní algoritmus: počítač sám kombinuje hodnoty těchto proměnných a vytváří jednu variantu návrhu za druhou. Třetím je simulace denního světla. Architekt si předem určí, co je dané a neměnné, a co smí program měnit. Pak zadá cíl, kterého má návrh dosáhnout. Hodnocení probíhá podle prostorové denní autonomie. Ta patří mezi takzvaně klimatické ukazatele: nepočítá s jedním ideálním zataženým nebem, ale s celoročními daty o počasí v daném místě. Výsledkem je podíl podlahy, kde po dostatečnou část roku stačí denní světlo. Běžný postup vypadá jinak. Architekt navrhne variantu, pošle ji na posouzení, počká na výsledek a podle něj ji upraví. Takových kol bývá několik za sebou. Nový nástroj tyto kroky spojí a varianty generuje i vyhodnocuje naráz. Autor uvádí, že vývoj návrhu díky tomu zabere nejméně o polovinu kratší dobu — z každých dvou hodin práce se tedy zhruba jedna ušetří. Denní světlo se tak dostane do rozhodování hned na začátku. To je období, kdy jde tvar budovy a rozmístění oken měnit ještě levně, zatímco později už změny stojí hodně peněz.</p>
+<h3>Proč je to důležité</h3>
+<p>Denní světlo ve třídách a kancelářích ovlivňuje, jak se v nich lidem pracuje a jak se cítí — a čím dřív se s ním při návrhu počítá, tím snáz a levněji se dá ovlivnit.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Deependra Pourel</dd>
+<dt>Časopis</dt>
+<dd>Rangahau Aranga AUT Graduate Review</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-07">7. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.24135/zmqxnm18" rel="noreferrer">10.24135/zmqxnm18</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7246744271" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.24135/zmqxnm18" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Práce vyšla v univerzitním sborníku studentských textů a nástroj byl vyzkoušený jen na zjednodušeném modelu místnosti, takže údaj o poloviční úspoře času uvádí sám autor a neopírá se o porovnání na skutečných projektech.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-2">
+<p class="paper-counter">Studie 2 z 5</p>
+<div class="summary"><p><span class="lead">Střed kyčelního kloubu se v rozborech chůze obvykle jen odhaduje — kloub leží příliš hluboko, než aby ho kamery viděly.</span> Autor práce proto zkusil hlavici stehenní kosti sledovat přímo ultrazvukem během chůze a její polohu v obraze mu průběžně hledal naučený počítačový program. Proti ultrazvuku umístil běžně používaný Harringtonův vzorec střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) víc dopředu. V úhlech kyčle z toho vyšel rozdíl kolem tří stupňů, tedy drobná odchylka, která se ale přenáší do dalších výpočtů. Pro děti a pro lidi s omezenou hybností, u nichž dosavadní postupy selhávají nejčastěji, jde o slibnou alternativu.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Rozbor chůze (gait analysis) pomáhá lékařům a fyzioterapeutům posoudit, jak se dítě pohybuje. Na kůži se nalepí odrazné značky a kamery je snímají. Počítač z nich dopočítá, kde leží středy kloubů. U kotníku nebo kolena je kost blízko pod kůží. Kyčel ale leží hluboko, takže se její střed musí odhadovat. Jedna možnost je použít vzorce odvozené z rozměrů pánve zdravých dospělých; tomu se říká Harringtonova metoda. Druhá možnost je dopočítat střed z pohybů stehna do velkého rozsahu. Takové pohyby ale malé děti nebo lidé s omezenou hybností často nezvládnou. Autor proto sáhl po ultrazvuku vedeném v ruce (3D free-hand ultrasonography). Ten hlavici stehenní kosti ukáže přímo, i za pohybu. Její polohu v obraze vyhledával program naučený na snímcích (deep neural network). Výsledky obou přístupů se rozešly. Harringtonův vzorec posadil střed kyčle o necelé dva centimetry (19,46 mm) blíž ke středu těla a asi o centimetr a půl (14,48 mm) dopředu. V úhlu kyčle to znamenalo rozdíl kolem tří stupňů, tedy malý, ale v měření dobře patrný posun. Starší práce navíc uvádí, že chyba tří centimetrů v určení středu kyčle vede zhruba k pětinové chybě ve vypočtených silách působících v kyčli. Pětina znamená jeden díl z pěti. Přímé sledování kosti by tedy mohlo rozbory chůze zpřesnit, a to právě u pacientů, u kterých dosavadní metody fungují nejhůř.</p>
+<h3>Proč je to důležité</h3>
+<p>Z rozborů chůze vycházejí rozhodnutí o operaci či rehabilitaci u dětí s poruchami hybnosti, takže přesnější určení středu kyčle znamená spolehlivější podklad pro tato rozhodnutí.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Kimia Samandar</dd>
+<dt>Časopis</dt>
+<dd>Rangahau Aranga AUT Graduate Review</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-07">7. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.24135/xn3cny80" rel="noreferrer">10.24135/xn3cny80</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7246024463" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.24135/xn3cny80" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o krátký příspěvek z univerzitního sborníku, který neuvádí, na kolika lidech měření proběhlo, takže zatím jde o předběžné srovnání dvou metod, ne o ověření v praxi.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-3">
+<p class="paper-counter">Studie 3 z 5</p>
+<div class="summary"><p><span class="lead">Pěnobeton je lehký beton plný drobných bublinek.</span> Hodí se na obklady odvodňovacích kanálů v chladných oblastech, protože dobře odolává mrazu. Má ale dvě slabiny: malou pevnost a to, že hodně nasává vodu. Čínští autoři do směsi přidali mletou granulovanou vysokopecní strusku (anglicky GGBS), tedy levný odpad z výroby železa. Při náhradě 20 % cementu struskou vzrostla pevnost v tlaku o 22,3 %, tedy zhruba o pětinu, a nasákavost klesla o 27,7 %, tedy přibližně o čtvrtinu.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Vlastnosti pěnobetonu stojí a padají s bublinkami. Když jsou nerovnoměrně velké a stěny mezi nimi řídké, materiál se snadno rozdrtí a saje vodu jako houba. Voda v pórech pak na mrazu zmrzne a materiál trhá. Autoři se proto zaměřili na tekutost čerstvé cementové kaše. Část cementu nahradili mletou vysokopecní struskou, což je jemně semletý vedlejší produkt z vysokých pecí. Sledovali, jak se kaše chová při míchání i po něm, a jak probíhá tuhnutí.</p>
+<p>Struska podle nich zvýšila takzvanou tixotropii kaše. To znamená, že směs při míchání teče, ale v klidu rychle zhoustne. Bublinky pěny se v takové kaši nestihnou slít dohromady ani vyplavat nahoru. Výsledkem jsou póry rovnoměrné velikosti, kulatého tvaru a s hutnými stěnami mezi nimi.</p>
+<p>Čísla to potvrzují. Při náhradě pětiny cementu struskou stoupla pevnost v tlaku o 22,3 % oproti srovnávací směsi. To je zhruba o pětinu víc. Nasákavost klesla o 27,7 %, tedy materiál nasaje asi o čtvrtinu méně vody než dřív.</p>
+<p>Zajímavé je, že zlepšení nepřineslo nic drahého. Struska je levnější než cement a běžně se jí část cementu nahrazuje. Navíc její výroba nezatěžuje ovzduší tolik jako pálení cementového slínku.</p>
+<h3>Proč je to důležité</h3>
+<p>Odvodňovací kanály a podobné stavby v chladných krajích praskají hlavně proto, že do materiálu zateče voda a ta pak zmrzne. Levná přísada z hutního odpadu tady prodlužuje životnost stavby a zároveň snižuje spotřebu cementu.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Zhengyu Yu, Shuo Lu, Yanli Su, Yifan Zhang, Kang Wang, Piqi Zhao a další</dd>
+<dt>Časopis</dt>
+<dd>Advances in Cement Research</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-07">7. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1680/jadcr.25.00185" rel="noreferrer">10.1680/jadcr.25.00185</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7242641681" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1680/jadcr.25.00185" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o laboratorní měření na vzorcích, ne o roky sledovaný skutečný kanál, a všechny údaje platí pro konkrétní použitou směs a jeden typ strusky.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-4">
+<p class="paper-counter">Studie 4 z 5</p>
+<div class="summary"><p><span class="lead">Zákazy telefonování za volantem, které platí pro všechny řidiče a zakazují držet telefon v ruce, se v USA pojí s nižším počtem smrtelných nehod dospívajících řidičů.</span> Vědci prošli údaje o 36 418 smrtelných nehodách, u nichž řídil šestnácti- nebo sedmnáctiletý člověk, a to ve všech padesáti státech USA mezi lety 1999 a 2022. Ve státech s plošným zákazem telefonu v ruce byla u sedmnáctiletých řidičů míra smrtelných nehod zhruba o čtvrtinu nižší než ve státech, které zakazovaly jen psaní zpráv. Zajímavé je, že samotný zákaz mířený pouze na mladé řidiče přinesl rozdíl mnohem menší — asi devět procent. Jinými slovy: pravidlo, které platí pro všechny, se zdá být pro bezpečnost mladých řidičů účinnější než pravidlo šité na míru jen jim.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Autoři použili takzvanou ekologickou panelovou analýzu — porovnávali celé státy mezi sebou podle toho, jaké zákony v daném roce a čtvrtletí platily, a sledovali, kolik smrtelných nehod na počet obyvatel v nich připadlo na řidiče ve věku 16 a 17 let. Dohromady šlo o 36 418 smrtelných nehod; asi čtyři z deseti měl za volantem šestnáctiletý řidič a dvě třetiny připadaly na chlapce. Jako srovnávací skupina posloužily státy, kde platil pouze zákaz psaní textových zpráv za jízdy a žádné zvláštní omezení pro mladé řidiče. Proti nim měly státy s plošným zákazem držení telefonu v ruce u sedmnáctiletých řidičů míru smrtelných nehod nižší o 24 % (tedy zhruba o čtvrtinu) tam, kde zvláštní zákaz pro mladé neplatil, a o 13 % (asi o jednu osminu) tam, kde platil. Kombinace zákazu psaní zpráv se zákazem pro mladé řidiče znamenala pokles jen o 9 %, tedy zhruba o jednu nehodu z jedenácti. U šestnáctiletých řidičů autoři takto jasný rozdíl nepopisují. Vysvětlení se nabízí celkem prosté: zákaz, který se týká všech, se dá lépe vymáhat — policista pozná telefon v ruce, ale těžko pozná věk řidiče — a zároveň mění chování dospělých, které dospívající kolem sebe vidí.</p>
+<h3>Proč je to důležité</h3>
+<p>Dopravní nehody patří mezi nejčastější příčiny úmrtí dospívajících a tahle práce naznačuje, která pravidla s tím mají co do činění a která méně. Pro rodiče i školy je to zároveň konkrétní argument v rozhovoru s mladým řidičem o telefonu za volantem.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Motao Zhu, Marco Benedetti, Alexander Evans, Cara Hamann, Jingzhen Yang, Gary A. Smith</dd>
+<dt>Časopis</dt>
+<dd>PEDIATRICS</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-07">7. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.1542/peds.2026-076917" rel="noreferrer">10.1542/peds.2026-076917</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7246472586" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.1542/peds.2026-076917" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o srovnání celých států, ne jednotlivých řidičů, takže studie ukazuje souvislost, nikoli prokázanou příčinu — do rozdílů mohly promluvit i jiné změny v dopravě či v zákonech a výsledky pocházejí z amerického prostředí.</dd>
+</dl>
+</article>
+<article class="paper" id="paper-5">
+<p class="paper-counter">Studie 5 z 5</p>
+<div class="summary"><p><span class="lead">Tep se dá změřit i bez dotyku — stačí obyčejná kamera.</span> Technika zvaná obrazová fotopletysmografie (anglicky image photoplethysmography, zkráceně iPPG) sleduje drobné změny barvy obličeje, které vznikají s každým úderem srdce. Autor prošel odbornou literaturu k tématu a shrnul, co už metoda umí a kde zatím selhává: největší potíže dělá pohyb snímaného člověka a měnící se osvětlení. Jedna z citovaných prací ukázala model, který dokáže měřit tep několika lidem ve videu najednou, nejméně čtyřem. Práce z toho vyvozuje návrh pro vietnamské nemocnice, kde pacienti dlouho čekají na změření tepu a tlaku.</p></div>
+<h3>Podrobné vysvětlení</h3>
+<p>Princip je jednoduchý. Při každém úderu srdce se do cév v obličeji nažene trocha krve navíc a kůže na okamžik nepatrně změní odstín. Oko to nepostřehne, kamera ano. Software tyto změny v barvě obrazu vyhodnotí a spočítá z nich tepovou frekvenci — bez elektrod, manžety a bez dotyku. Autor nesbíral vlastní data. Prošel odbornou literaturu podle postupu PRISMA, tedy podle předem daných pravidel pro vyhledávání a třídění studií, aby výběr nebyl náhodný. Do přehledu zahrnul 111 článků z odborných časopisů a konferencí, tedy několik set stran textu, a hledal v nich opakující se slabiny. Dvě vystupují nejvíc: když se snímaný člověk hýbe, signál se rozpadá, a podobně mu škodí měnící se světlo v místnosti. Novější práce se to snaží řešit lepšími výpočetními postupy — tedy přesnějšími návody, podle kterých program obraz zpracovává. Jedna citovaná studie zvládla měřit tep nejméně čtyřem lidem ve videu zároveň. Praktická část textu je návrh, ne hotové řešení. Ve vietnamských nemocnicích ve velkých městech pacienti dlouho čekají na změření tepu a tlaku, než se dostanou k lékaři. Fronty se tím protahují a roste riziko nákazy, například covidem nebo kožními chorobami. Bezdotykové měření z kamery by podle autora mohlo čekání i provozní náklady snížit. Zda to tak dopadne, se teprve ukáže.</p>
+<h3>Proč je to důležité</h3>
+<p>Běžná kamera by mohla v čekárnách, ordinacích i doma nahradit část přístrojů, které dnes musíte mít přilepené na těle — a to je zajímavé všude, kde se čeká ve frontě nebo kde je dotyk nepříjemný či rizikový.</p>
+<h3>Chci vědět víc</h3>
+<dl class="reference">
+<dt>Autoři</dt>
+<dd>Christina Hong Thuy Nguyen</dd>
+<dt>Časopis</dt>
+<dd>Rangahau Aranga AUT Graduate Review</dd>
+<dt>Datum zveřejnění</dt>
+<dd><time datetime="2026-12-07">7. prosince 2026</time></dd>
+<dt>DOI (trvalý odkaz na studii)</dt>
+<dd><a href="https://doi.org/10.24135/pxp4aq92" rel="noreferrer">10.24135/pxp4aq92</a></dd>
+<dt>Záznam v databázi OpenAlex</dt>
+<dd><a href="https://openalex.org/W7246745967" rel="noreferrer">Otevřít záznam</a></dd>
+<dt>Stránka studie</dt>
+<dd><a href="https://doi.org/10.24135/pxp4aq92" rel="noreferrer">Otevřít stránku studie</a></dd>
+<dt>Na co si dát pozor</dt>
+<dd>Jde o přehled cizích studií doplněný o návrh, nikoli o vlastní měření nebo ověření v nemocnici, a samotná technika zatím spolehlivě nefunguje při pohybu a měnícím se osvětlení.</dd>
+</dl>
+</article>
+</main>
+<footer>
+<p>Tyto stránky připravuje počítačový program z veřejně dostupných záznamů o studiích. Když je pro vás něco důležité, otevřete si původní studii a přečtěte si ji sami.</p>
+<p>Tato stránka vznikla 8. prosince 2026.</p>
+<p class="nav"><a href="../index.html">Zpět na přehled všech dní</a></p>
+</footer>
+</div>
+</body>
+</html>
