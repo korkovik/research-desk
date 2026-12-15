@@ -1,0 +1,934 @@
+{
+  "date": "2026-12-15",
+  "categoryKey": "biology-food-agriculture",
+  "categoryLabel": "Biologie, jídlo a zemědělství",
+  "language": "cs",
+  "entries": [
+    {
+      "candidate": {
+        "id": "openalex:W7223392021",
+        "title": "Effects of Sesame-Based Doughnut Consumption on the Anthropometric Measurements of School-Aged Children in Rural Pakistan",
+        "abstract": "Present study evaluated the effect of sesame cake flour-supplemented doughnuts on selected anthropometric indicators of school-aged children in a rural area of Vehari District, Punjab, Pakistan. A 60-day intervention study was conducted among 45 male school children aged 9–12 years, who were randomly allocated into three groups (n=15 per group). The control group received doughnuts without sesame flour, while the intervention groups received doughnuts containing 10% and 20% sesame cake flour, respectively. Each child received 100 g of doughnuts during the mid-day school break on school days. Anthropometric measurements, including height, weight, body mass index (BMI), head circumference and mid-upper arm circumference (MUAC), were assessed at baseline, 30 days and 60 days. The results showed significant effects of treatment and study interval on body weight and BMI, whereas changes in height, head circumference and MUAC were not statistically significant. Children receiving the 20% sesame flour doughnuts showed an increase in body weight from 37.95±0.18 kg at baseline to 38.75±0.37 kg after 60 days, while BMI increased from 18.25±0.12 to 18.54±0.26 kg/m². The greatest overall improvement in weight was observed among children receiving sesame-supplemented doughnuts. These findings suggest that incorporation of sesame cake flour into doughnuts may improve selected anthropometric indicators, particularly body weight and BMI, among school-aged children over a short intervention period. However, the findings should not be interpreted as evidence of correction of micronutrient deficiencies or malnutrition, and further studies with larger and more diverse populations and longer follow-up are warranted.",
+        "date": "2026-12-15",
+        "url": "https://doi.org/10.54219/fni.04.02.2026.566",
+        "licence": "cc-by-nc-nd",
+        "source": "openalex",
+        "doi": "10.54219/fni.04.02.2026.566",
+        "openAlexId": "W7223392021",
+        "subfield": {
+          "id": "subfields/1110",
+          "name": "Plant Science"
+        },
+        "field": {
+          "id": "fields/11",
+          "name": "Agricultural and Biological Sciences"
+        },
+        "topic": {
+          "id": "T13218",
+          "name": "Sesame and Sesamin Research"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://journals.pagepal.org/index.php/FNI/article/download/566/709",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Sabiha Abbas",
+          "Ali Usman",
+          "Sidra Nazir",
+          "Sana Saadat",
+          "Mian Kamran Sharif",
+          "Maryam Anwar"
+        ],
+        "venue": "Food and Nutrition Insights",
+        "indexedDate": "2026-10-24",
+        "referencedWorksCount": 21,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.958,
+          "everydayRelevance": 1,
+          "freshness": 1,
+          "credibility": 0.7185,
+          "total": 0.9438,
+          "explainDetail": {
+            "v": 1,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.28
+          },
+          "everydayDomains": [
+            "school",
+            "health",
+            "body",
+            "family"
+          ],
+          "subfieldKey": "subfields/1110",
+          "evidence": [
+            "total 0.9438 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.96 = P 1.00 − 0.45×t 0.00 − 0.15×j 0.28",
+            "outcome verbs (v 1.00): increased, increases, improves, improvement",
+            "recognisable subjects (s 1.00): children (title, ×2), schools (title, ×2)",
+            "quantified effect (q 1): percentage, sample size",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.28): 7/250 abstract tokens are long or alphanumeric",
+            "everyday relevance 1.00: 4 domain(s) — school, health, body, family",
+            "everyday terms (6): school, schools, treatment, body weight, child, children",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-15)",
+            "credibility 0.72 = 0.40×c1 1.00 + 0.25×c2 0.29 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Food and Nutrition Insights",
+            "c2 0.29: n = 15",
+            "c3 1.00: open access under cc-by-nc-nd",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Vědci v pákistánském okrese Vehári rozdělili 45 chlapců ve věku 9 až 12 let do tří skupin po patnácti. Každý školní den dostali o přestávce 100 gramů koblih — buď obyčejných, nebo s příměsí mouky ze sezamových výlisků (sesame cake flour). Jde o to, co ze semínek zbude po vylisování oleje. Po dvou měsících přibrali chlapci s nejvyšší dávkou sezamu zhruba 0,8 kilogramu, tedy necelé kilo. Výška, obvod hlavy ani obvod paže se měřitelně nezměnily a pokus byl krátký a na malém počtu dětí.",
+        "podrobneVysvetleni": "Pokus trval 60 dnů, tedy dva měsíce. Zapojilo se 45 chlapců, což je zhruba velikost jedné školní třídy. Bylo jim 9 až 12 let, tedy mladší školní věk. Losem je vědci rozdělili do tří stejně velkých skupin po patnácti dětech. Kontrolní skupina dostávala koblihy bez sezamu. Druhá skupina koblihy s 10 % sezamové mouky, tedy s desetinou. Třetí skupina s 20 %, tedy s pětinou. Každý chlapec dostal každý školní den o přestávce 100 gramů koblih, tedy porci velikosti běžné školní svačiny. Výzkumníci dětem měřili výšku, hmotnost, obvod hlavy, obvod paže a BMI (poměr hmotnosti a výšky). Měřili třikrát: na začátku, po 30 dnech, tedy po měsíci, a na konci po dvou měsících. Rozdíly se ukázaly jen u hmotnosti a BMI. Chlapci z „pětinové\" skupiny vážili na začátku v průměru 37,95 kilogramu a na konci 38,75 kilogramu. Přibrali tedy asi 0,8 kilogramu, tedy necelé kilo. Jejich BMI stouplo z 18,25 na 18,54, což je rozdíl necelých tří desetin bodu — na pohled nepoznatelný. U výšky, obvodu hlavy a obvodu paže nenašli autoři žádnou průkaznou změnu. Sami zdůrazňují, že přírůstek na váze neznamená, že se dětem doplnily chybějící vitaminy a minerály nebo že se vyřešila podvýživa.",
+        "procJeToDulezite": "Sezamové výlisky jsou levný vedlejší produkt lisování oleje a tahle práce zkouší, jestli se z nich dá udělat běžná školní svačina. Pro školy v chudších oblastech je to praktická otázka: co dětem o přestávce dát, aby to bylo dostupné i výživné.",
+        "poznamkaKOmezenim": "Jde o velmi malý a krátký pokus — 45 chlapců, žádné dívky, dva měsíce — takže výsledek je předběžný a autoři sami volají po větších studiích s delším sledováním."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 45,
+              "end": 47
+            },
+            "matchedText": "45",
+            "messageCs": "Číslo „45“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „45 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[45,47]: 45"
+          },
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 64,
+              "end": 65
+            },
+            "matchedText": "9",
+            "messageCs": "Číslo „9“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „9 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[64,65]: 9"
+          },
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 356,
+              "end": 359
+            },
+            "matchedText": "0,8",
+            "messageCs": "Číslo „0,8“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „0,8 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[356,359]: 0,8"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_gloss:kontrolni-skupina",
+            "span": {
+              "start": 224,
+              "end": 241
+            },
+            "matchedText": "Kontrolní skupina",
+            "messageCs": "Termín „kontrolní skupina“ není v téže větě vysvětlen běžnými slovy. Doplňte vysvětlení (např. „…, tedy …“) nebo termín nepoužívejte.",
+            "detail": "jargon:no_gloss:kontrolni-skupina @ podrobneVysvetleni[224,241]: Kontrolní skupina"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 296,
+              "end": 300
+            },
+            "matchedText": "10 %",
+            "messageCs": "Číslo „10 %“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „10 % — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[296,300]: 10 %"
+          }
+        ],
+        "soft": []
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7248772445",
+        "title": "SOIL CULTIVATION METHODS FOR ROW CROPS: ECONOMIC, ENERGY, AND AGROECOLOGICAL EFFICIENCY",
+        "abstract": "The study aimed to evaluate the impact of different primary tillage systems on the productivity of maize (Zea mays) and sunflower (Helianthus annuus) on typical chernozem soils in the Sumy region during 2024–2025. The experimental design included four tillage treatments: conventional ploughing (20–22 cm), deep loosening (35–40 cm), and two non-inversion options heavy cultivator and disk cultivation (both at 12–14 cm). Results showed that conventional ploughing remains the most effective agrotechnical tool, providing maximum yields of 9.26 t ha-1 for maize and 3.03 t ha-1 for sunflower. Transitioning to non-inversion tillage methods led to a statistically significant decrease in sunflower yield by 0.26–052 t ha-1. From an economic standpoint, ploughing achieved the highest conditional profit (1246.00 EUR ha-1 for sunflower and 769.58 EUR ha-1 for maize) and a profitability level of up to 195%. However, energy assessment revealed that non-inversion systems were more efficient, with the energy efficiency ratio increasing to 6.3 for sunflower and 2.3 for maize, compared to 5.4 and 2.1 under plowing, respectively. The study concludes that while conventional ploughing is currently the most profitable strategy, non-inversion tillage offers significant potential for reducing energy intensity in sustainable farming systems.",
+        "date": "2026-12-15",
+        "url": "https://doi.org/10.17707/agricultforest.72.4.01",
+        "licence": "cc-by",
+        "source": "openalex",
+        "doi": "10.17707/agricultforest.72.4.01",
+        "openAlexId": "W7248772445",
+        "subfield": {
+          "id": "subfields/1111",
+          "name": "Soil Science"
+        },
+        "field": {
+          "id": "fields/11",
+          "name": "Agricultural and Biological Sciences"
+        },
+        "topic": {
+          "id": "T12792",
+          "name": "Soil Management and Crop Yield"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://doi.org/10.17707/agricultforest.72.4.01",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "M.G. Sobko",
+          "Andrii Butenko",
+          "Оксана Лаговська",
+          "Ольга Миколаївна Бакуменко",
+          "Ihor KOVALENKO",
+          "Svitlana MEDVID",
+          "Л. М. Бурко",
+          "Roman TKACHENKO",
+          "Vladyslav Hordiienko"
+        ],
+        "venue": "The Journal Agriculture and Forestry",
+        "indexedDate": "2026-12-09",
+        "referencedWorksCount": 0,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.7869,
+          "everydayRelevance": 0.9333,
+          "freshness": 1,
+          "credibility": 0.745,
+          "total": 0.8604,
+          "explainDetail": {
+            "v": 0.5,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.2538
+          },
+          "everydayDomains": [
+            "energy",
+            "health",
+            "work"
+          ],
+          "subfieldKey": "subfields/1111",
+          "evidence": [
+            "total 0.8604 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.79 = P 0.82 − 0.45×t 0.00 − 0.15×j 0.25",
+            "outcome verbs (v 0.50): decreases, led to",
+            "recognisable subjects (s 1.00): crops (title, ×2), maize, soil (title, ×2)",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.25): 5/197 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.93: 3 domain(s) — energy, health, work",
+            "everyday terms (4): energy, energy efficiency, treatment, productivity",
+            "freshness 1.00: 0 day(s) old (effective date 2026-12-15)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in The Journal Agriculture and Forestry",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "no tldr; falling back to the source abstract (§4.2)"
+      },
+      "summary": {
+        "souhrn": "Na úrodných černozemích v Sumské oblasti na Ukrajině porovnávali vědci dva roky čtyři způsoby podzimního zpracování půdy pod kukuřici a slunečnici. Klasická orba pluhem dala nejvyšší výnosy — 9,26 tuny kukuřice a 3,03 tuny slunečnice z hektaru — a také největší zisk. Mělčí zpracování bez obracení půdy snížilo výnos slunečnice o 0,26 až 0,52 tuny na hektar, tedy zhruba o desetinu. Zato spotřebovalo méně energie: na každou vloženou jednotku nafty, hnojiv a práce vrátilo víc energie v úrodě než orba. Z pohledu peněz tedy zatím vede pluh, z pohledu spotřebované energie mělčí varianty.",
+        "podrobneVysvetleni": "Pokus běžel v letech 2024 a 2025 na typické černozemi, tedy na půdě s hlubokou tmavou vrstvou humusu. Vědci zkoušeli čtyři způsoby základního zpracování půdy. Pluh půdu obrací do hloubky 20 až 22 centimetrů. Hluboký kypřič ji rozruší až do 35 až 40 centimetrů, ale neobrací ji. Dvě mělké varianty, těžký kypřič a disky, pracují jen do 12 až 14 centimetrů. To je zhruba hloubka rýče proti hloubce dlaně.\n\nNejvyšší výnosy sklidili po orbě: 9,26 tuny kukuřice a 3,03 tuny slunečnice z hektaru. U slunečnice se po přechodu na zpracování bez obracení výnos snížil o 0,26 až 0,52 tuny na hektar. Rozdíl byl statisticky významný, tedy nešlo o náhodu měření.\n\nPeněžní bilance vyšla také ve prospěch pluhu. U slunečnice vynesl zisk 1246 eur z hektaru, u kukuřice 769,58 eur. Rentabilita dosáhla až 195 procent — na každé vložené euro se tedy vrátilo skoro tři.\n\nJinak to dopadlo u energie. Vědci porovnali energii uloženou v úrodě s energií vloženou do pěstování, tedy s naftou, hnojivy a prací. U slunečnice vyšel po mělkém zpracování poměr 6,3 místo 5,4 u orby. U kukuřice 2,3 místo 2,1. Mělčí zpracování tedy hospodaří s energií úsporněji, i když vydělá míň.",
+        "procJeToDulezite": "Jak se orá, se promítne do ceny potravin i do spotřeby nafty v zemědělství. Studie ukazuje, že nejvýdělečnější postup nemusí být zároveň ten energeticky nejúspornější.",
+        "poznamkaKOmezenim": "Jde o dvouletý pokus v jediné oblasti a na jednom typu půdy, takže jinde a při jiných cenách vstupů může bilance vyjít odlišně."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 187,
+              "end": 189
+            },
+            "matchedText": "20",
+            "messageCs": "Číslo „20“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „20 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[187,189]: 20"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 193,
+              "end": 195
+            },
+            "matchedText": "22",
+            "messageCs": "Číslo „22“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „22 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[193,195]: 22"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 240,
+              "end": 242
+            },
+            "matchedText": "35",
+            "messageCs": "Číslo „35“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „35 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[240,242]: 35"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 246,
+              "end": 248
+            },
+            "matchedText": "40",
+            "messageCs": "Číslo „40“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „40 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[246,248]: 40"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 438,
+              "end": 442
+            },
+            "matchedText": "9,26",
+            "messageCs": "Číslo „9,26“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „9,26 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[438,442]: 9,26"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 459,
+              "end": 463
+            },
+            "matchedText": "3,03",
+            "messageCs": "Číslo „3,03“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „3,03 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[459,463]: 3,03"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1033,
+              "end": 1036
+            },
+            "matchedText": "6,3",
+            "messageCs": "Číslo „6,3“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „6,3 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1033,1036]: 6,3"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1043,
+              "end": 1046
+            },
+            "matchedText": "5,4",
+            "messageCs": "Číslo „5,4“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „5,4 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1043,1046]: 5,4"
+          }
+        ],
+        "soft": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_english_original:statisticky-vyznamny",
+            "span": {
+              "start": 601,
+              "end": 621
+            },
+            "matchedText": "statisticky významný",
+            "messageCs": "U termínu „statisticky významný“ chybí při prvním použití anglický originál v závorce (např. „statisticky významný (statistically significant)“). Čtenář ten anglický výraz potká jinde (§2).",
+            "detail": "jargon:no_english_original:statisticky-vyznamny @ podrobneVysvetleni[601,621]: statisticky významný"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7250191411",
+        "title": "Antifungal activity of mineral–biological composites based on zeolite and silica for pre-sowing treatment of wheat seeds",
+        "abstract": "Modern agriculture requires increasing the efficiency of plant protection systems while reducing negative environmental impacts, which determines the relevance of developing environmentally safe agents against phytopathogens. A promising approach is the use of mineral–biological composites based on mineral carriers combined with microorganisms. The aim of this work was to develop composites based on hydrophilic zeolite (clinoptilolite) and hydrophobic fumed silica AM-1-200 with Bacillus subtilis and Trichoderma harzianum and to perform a preliminary evaluation of their antifungal activity and effect on seed germination. It was found that pre-sowing treatment of wheat seeds with a 7-day storage period provided a lower proportion of fungal-infected grains compared to immediate treatment at sowing. Zeolite-based composites reduced the proportion of infected seeds to 4 – 12% (B. subtilis) and 4 – 26% (T. harzianum), whereas for AM-1-200 these values were 0 – 6% and 6 – 22%, respectively. It was shown that zeolite-based composites maintained seed germination at 80 – 94% with germination energy of 56 – 84%, while AM-1-200 samples with B. subtilis increased both parameters (82 – 96% and 92 – 96%, respectively). The obtained preliminary results indicate the potential of the evaluated composites as environmentally safe systems for pre-sowing wheat seed treatment and highlight the necessity of further studies with independent replicates for statistical validation of the observed trends.",
+        "date": "2026-12-14",
+        "url": "https://doi.org/10.15407/surface.2026.18.174",
+        "licence": "cc-by",
+        "source": "openalex",
+        "doi": "10.15407/surface.2026.18.174",
+        "openAlexId": "W7250191411",
+        "subfield": {
+          "id": "subfields/1110",
+          "name": "Plant Science"
+        },
+        "field": {
+          "id": "fields/11",
+          "name": "Agricultural and Biological Sciences"
+        },
+        "topic": {
+          "id": "T10076",
+          "name": "Plant-Microbe Interactions and Immunity"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": null,
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "A. P. Holovan",
+          "Iryna Viktorivna Siora",
+          "Tetiana V. Krupska",
+          "Vladimir V. Turov"
+        ],
+        "venue": "Surface",
+        "indexedDate": "2026-12-10",
+        "referencedWorksCount": 29,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.7786,
+          "everydayRelevance": 0.9,
+          "freshness": 0.9286,
+          "credibility": 0.7888,
+          "total": 0.841,
+          "explainDetail": {
+            "v": 0.75,
+            "s": 0.75,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.4762
+          },
+          "everydayDomains": [
+            "energy",
+            "health",
+            "work"
+          ],
+          "subfieldKey": "subfields/1110",
+          "evidence": [
+            "total 0.8410 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.78 = P 0.85 − 0.45×t 0.00 − 0.15×j 0.48",
+            "outcome verbs (v 0.75): reduced, increased, lowers",
+            "recognisable subjects (s 0.75): plants, wheat (title, ×2)",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.48): 10/210 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.90: 3 domain(s) — energy, health, work",
+            "everyday terms (3): energy, treatment, work",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-14)",
+            "credibility 0.79 = 0.40×c1 1.00 + 0.25×c2 0.58 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Surface",
+            "c2 0.58: n = 200",
+            "c3 1.00: open access under cc-by",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.15407/surface.2026.18.174)"
+      },
+      "summary": {
+        "souhrn": "Obalit pšeničné zrno před setím směsí jemného minerálu a užitečného mikroba dokáže znatelně snížit množství plísní na osivu. Vědci použili dva nosiče — přírodní zeolit, který vodu přitahuje, a jemný křemičitý prášek, který ji naopak odpuzuje — a na oba navázali buď bakterii Bacillus subtilis, nebo plíseň Trichoderma harzianum. Podíl napadených zrn klesl u zeolitu s bakterií na 4 až 12 procent (nanejvýš jedno zrno z osmi), u křemičitého prášku s bakterií dokonce na 0 až 6 procent, tedy nejvýš šest zrn ze sta. Klíčivost přitom neutrpěla: u téhle kombinace vyklíčilo 82 až 96 semen ze sta. Jde ovšem o předběžné výsledky, které si samotní autoři netroufají statisticky potvrdit.",
+        "podrobneVysvetleni": "Myšlenka je jednoduchá. Užitečné mikroby, které potlačují choroboplodné houby, se na suchém zrnu špatně udrží. Vědci je proto nejdřív usadili na drobné minerální částice. První z nich byl zeolit — hornina plná dutinek, která nasává vodu. Druhou jemný křemičitý prášek (fumed silica), který vodu naopak odpuzuje. Na oba nosiče navázali bakterii Bacillus subtilis a plíseň Trichoderma harzianum, obojí známé jako pomocníky proti chorobám rostlin.\n\nPšeničná semena pak ošetřili dvěma způsoby: buď je zaseli hned, nebo je nechali týden ležet. Lépe dopadlo čekání — ošetřená a týden skladovaná zrna měla méně plísní než ta zasetá okamžitě. U zeolitu s bakterií zůstalo napadených 4 až 12 procent zrn, tedy nanejvýš jedno z osmi. Se zeolitem a plísní Trichoderma to bylo 4 až 26 procent, v nejhorším případě tedy zhruba každé čtvrté zrno. Křemičitý prášek s bakterií se dostal na 0 až 6 procent, tedy nejvýš šest zrn ze sta.\n\nDůležité je, že samotné zrno ošetření snášelo. U zeolitových směsí vyklíčilo 80 až 94 semen ze sta. Rychle a najednou jich vzešlo 56 až 84 ze sta — tedy zhruba šest až osm z deseti. Křemičitý prášek s bakterií obě čísla ještě zvedl: 82 až 96 vyklíčených a 92 až 96 rychle vzešlých ze sta.",
+        "procJeToDulezite": "Moření osiva se dnes běžně dělá chemickými přípravky; pokud by stačil minerální prášek s užitečným mikrobem, dostalo by se do půdy i do potravin méně chemie. Pro běžného čtenáře je to ukázka, jak se zemědělství snaží chránit úrodu šetrnějšími cestami.",
+        "poznamkaKOmezenim": "Jde o předběžný pokus bez nezávislého opakování, takže uvedené rozsahy ukazují spíš naznačený trend než ověřený výsledek — statistické potvrzení autoři teprve plánují."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 329,
+              "end": 513
+            },
+            "matchedText": "Podíl napadených zrn klesl u zeolitu s bakterií na 4 až 12 procent (nanejvýš jedno zrno z osmi), u křemičitého prášku s bakterií dokonce na 0 až 6 procent, tedy nejvýš šest zrn ze sta.",
+            "messageCs": "Tato věta má 35 slov a je moc dlouhá: „Podíl napadených zrn klesl u zeolitu s bakterií na 4 až 12 procent (nanejvýš je…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[329,513]: Podíl napadených zrn klesl u zeolitu s bakterií na 4 až 12 procent (nanejvýš jedno zrno z osmi), u křemičitého prášku s bakterií dokonce na 0 až 6 procent, tedy nejvýš šest zrn ze sta."
+          },
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 570,
+              "end": 572
+            },
+            "matchedText": "82",
+            "messageCs": "Číslo „82“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „82 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[570,572]: 82"
+          },
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 576,
+              "end": 578
+            },
+            "matchedText": "96",
+            "messageCs": "Číslo „96“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „96 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[576,578]: 96"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1153,
+              "end": 1155
+            },
+            "matchedText": "82",
+            "messageCs": "Číslo „82“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „82 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1153,1155]: 82"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1159,
+              "end": 1161
+            },
+            "matchedText": "96",
+            "messageCs": "Číslo „96“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „96 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1159,1161]: 96"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1176,
+              "end": 1178
+            },
+            "matchedText": "92",
+            "messageCs": "Číslo „92“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „92 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1176,1178]: 92"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1182,
+              "end": 1184
+            },
+            "matchedText": "96",
+            "messageCs": "Číslo „96“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „96 — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1182,1184]: 96"
+          }
+        ],
+        "soft": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "untranslated-english",
+            "ruleId": "english_sentence:title_echo",
+            "span": {
+              "start": 726,
+              "end": 734
+            },
+            "matchedText": " zeolite",
+            "messageCs": "Text opisuje původní název článku („ zeolite“). Nadpis i vysvětlení mají být napsané vlastními, běžnými slovy.",
+            "detail": "english_sentence:title_echo @ podrobneVysvetleni[726,734]:  zeolite"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7250723370",
+        "title": "Double-level bottom design improves molting performance, production, and financial feasibility in individual-apartment culture of mud crab (Scylla serrata)",
+        "abstract": "Mud crabs ( Scylla serrata ) naturally experience both submerged and partially air-exposed conditions, which may influence molting and overall performance. This study evaluated the growth and performance of a soft-shell crab farming using a double-level bottom-box configuration. A double-level bottom (DLB) was developed by adding an elevated platform to create shallow (1–2 cm) and deep (5–7 cm) water areas, allowing the crabs to choose between partial emersion or fully submersion. The DLB system was compared with a conventional single-level bottom (SLB). A total of 60 crabs (97.17 ± 12.89 g/ind) were reared individually for 30 days in a recirculating aquaculture system (30 replicates/treatment; one crab/box). The molting rate and survival rate in DLB (23.33%; 83.3%) did not differ significantly ( p > 0.05) from SLB (16.67%; 70.0%). However, DLB significantly showed improvements in absolute weight growth rate, and feed conversion ratio for non-molting crabs ( p < 0.05). In a financial scenario analysis at a scale of 3000 individuals/cycle and 12 cycles/year, DLB increased projected capital and operational costs by 0.45% and 4%, respectively, but increased projected revenue and profit by 9.1% and 111%, respectively. DLB also also had a higher net present value (US$ 42,988 vs. US$ 18,831) and internal rate of return (17.23% vs. 11.28%) than SLB. This study concluded that the DLB design improved growth, feed conversion, and showed higher projected profitability, offering a simple innovation for mud crab farming.",
+        "date": "2026-12-13",
+        "url": "https://doi.org/10.1016/j.aqrep.2026.103983",
+        "licence": "cc-by-nc",
+        "source": "openalex",
+        "doi": "10.1016/j.aqrep.2026.103983",
+        "openAlexId": "W7250723370",
+        "subfield": {
+          "id": "subfields/1104",
+          "name": "Aquatic Science"
+        },
+        "field": {
+          "id": "fields/11",
+          "name": "Agricultural and Biological Sciences"
+        },
+        "topic": {
+          "id": "T10450",
+          "name": "Aquaculture Nutrition and Growth"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://www.sciencedirect.com/science/article/pii/S235251342600623X/pdf",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Irzal Effendi",
+          "Ammar Dzaky Maulana",
+          "Iis Diatin",
+          "Apriana Vinasyiam",
+          "Muhammad Qustam Sahibuddin"
+        ],
+        "venue": "Aquaculture Reports",
+        "indexedDate": "2026-12-13",
+        "referencedWorksCount": 40,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.75,
+          "everydayRelevance": 0.9333,
+          "freshness": 0.8571,
+          "credibility": 0.8623,
+          "total": 0.8363,
+          "explainDetail": {
+            "v": 1,
+            "s": 0,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0
+          },
+          "everydayDomains": [
+            "health",
+            "money",
+            "housing"
+          ],
+          "subfieldKey": "subfields/1104",
+          "evidence": [
+            "total 0.8363 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.75 = P 0.75 − 0.45×t 0.00 − 0.15×j 0.00",
+            "outcome verbs (v 1.00): increased, improved, improves (title, ×2), improvement",
+            "recognisable subjects (s 0.00): none",
+            "quantified effect (q 1): percentage, p-value",
+            "title concreteness (c 1.00): no penalty",
+            "everyday relevance 0.93: 3 domain(s) — health, money, housing",
+            "everyday terms (4): treatment, cost, costs, apartment",
+            "freshness 0.86: 2 day(s) old (effective date 2026-12-13)",
+            "credibility 0.86 = 0.40×c1 1.00 + 0.25×c2 0.87 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Aquaculture Reports",
+            "c2 0.87: n = 3000",
+            "c3 1.00: open access under cc-by-nc",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.1016/j.aqrep.2026.103983)"
+      },
+      "summary": {
+        "souhrn": "Krabi bahenní (Scylla serrata) se v přírodě střídavě brodí mělčinou a potápějí, a tak zkusili vědci dát jim tu volbu i v chovu. Do plastových boxů, v nichž se krabi chovají po jednom, přidali vyvýšený stupínek: na něm zůstává voda hluboká 1 až 2 centimetry (zhruba tloušťka prstu), vedle je hlubší kout s 5 až 7 centimetry vody (asi jako výška krabičky od sirek). Svlékání krunýře ani přežívání se proti běžnému rovnému dnu průkazně nezlepšilo, ale krabi, kteří se během pokusu nesvlékli, v nových boxech rostli rychleji a lépe zužitkovali krmivo. Propočet pro farmu pak vyšel tak, že mírně vyšší náklady na stupínek se vrátí ve vyšších tržbách. Jde o jednoduchou úpravu, kterou by chovatel zvládl bez nové technologie.",
+        "podrobneVysvetleni": "Krabi bahenní žijí střídavě pod vodou a napůl na suchu, a to může ovlivňovat, jak se jim daří svlékat krunýř. Vědci proto do chovných boxů přidali vyvýšenou plošinu: na ní je mělčina hluboká 1 až 2 centimetry, tedy voda sotva přes krunýř, zhruba na tloušťku prstu, vedle ní hlubší část se 5 až 7 centimetry vody, asi jako výška krabičky od sirek. Krab si sám vybere. Takové dvouúrovňové dno porovnali s obvyklým rovným dnem. Chovali 60 krabů o průměrné hmotnosti 97 gramů, tedy asi jako větší jablko, každého zvlášť po 30 dnů, 30 boxů na každou variantu. Svlékání krunýře se lišilo jen zdánlivě: 23,33 % krabů, tedy zhruba každý čtvrtý, proti 16,67 %, tedy zhruba každému šestému. Podobně přežití: 83,3 %, tedy pět ze šesti, proti 70 %, tedy sedmi z deseti. Tyhle rozdíly mohly vzniknout náhodou. Průkazně lépe na tom byli krabi, kteří se nesvlékli — přibývali na váze rychleji a na stejný přírůstek spotřebovali méně krmiva. Ekonomický propočet pro farmu s 3000 kraby v cyklu a 12 cykly ročně vyšel takto: pořizovací náklady vyšší o 0,45 %, tedy necelé půl procenta, provozní o 4 %, tedy o jednu dvacetinu, zato tržby o 9,1 %, tedy zhruba o desetinu, a zisk o 111 %, tedy víc než dvojnásobně. Celková výnosnost investice byla odhadnuta na 42 988 dolarů proti 18 831, tedy zhruba 43 tisíc proti necelým 19 tisícům.",
+        "procJeToDulezite": "Ukazuje to, že i drobná úprava chovného boxu — kousek vyvýšené podlahy — může zvířatům prospět a chovateli se vyplatit, bez drahé techniky. A měkkýši s měkkým krunýřem patří mezi ceněné potraviny, takže jde o reálný způsob, jak chovat hospodárněji.",
+        "poznamkaKOmezenim": "Pokus trval jen 30 dnů a zahrnul 60 krabů, takže rozdíly ve svlékání a přežití nebyly průkazné, a ekonomické výsledky jsou modelový odhad, ne výsledek skutečného provozu farmy."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 926,
+              "end": 1193
+            },
+            "matchedText": "Ekonomický propočet pro farmu s 3000 kraby v cyklu a 12 cykly ročně vyšel takto: pořizovací náklady vyšší o 0,45 %, tedy necelé půl procenta, provozní o 4 %, tedy o jednu dvacetinu, zato tržby o 9,1 %, tedy zhruba o desetinu, a zisk o 111 %, tedy víc než dvojnásobně.",
+            "messageCs": "Tato věta má 49 slov a je moc dlouhá: „Ekonomický propočet pro farmu s 3000 kraby v cyklu a 12 cykly ročně vyšel takto…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ podrobneVysvetleni[926,1193]: Ekonomický propočet pro farmu s 3000 kraby v cyklu a 12 cykly ročně vyšel takto: pořizovací náklady vyšší o 0,45 %, tedy necelé půl procenta, provozní o 4 %, tedy o jednu dvacetinu, zato tržby o 9,1 %, tedy zhruba o desetinu, a zisk o 111 %, tedy víc než dvojnásobně."
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1280,
+              "end": 1288
+            },
+            "matchedText": "43 tisíc",
+            "messageCs": "Číslo „43 tisíc“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „43 tisíc — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1280,1288]: 43 tisíc"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 1303,
+              "end": 1313
+            },
+            "matchedText": "19 tisícům",
+            "messageCs": "Číslo „19 tisícům“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „19 tisícům — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[1303,1313]: 19 tisícům"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=21.22",
+            "messageCs": "Věty jsou v průměru moc dlouhé (21,2 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=21.22"
+          }
+        ],
+        "soft": [
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R3",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "longSentenceCount=3",
+            "messageCs": "Počet vět delších než 30 slov: 3. Zkraťte je na dvě kratší věty.",
+            "detail": "readability:R3 @ all[0,0]: longSentenceCount=3"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "id": "openalex:W7251056176",
+        "title": "Risk-aware optimization reconciles productivity and sustainability in China’s wheat systems",
+        "abstract": "Reconciling crop production with environmental sustainability remains a central challenge for global agriculture, particularly in smallholder-dominated systems like China’s wheat farming. Conventional optimizations often target theoretical optima while overlooking farmers’ aversion to yield losses. Here, we develop a farmer-oriented optimization framework integrating crop models, evolutionary algorithms, and machine learning to co-optimize nitrogen and water management. Using different yield-change thresholds from gain-oriented (T + 10%, T + 5%) to loss-tolerant (T-5%, T-10%) strategies, our approach unlocks substantial environmental co-benefits: the yield-neutral T0 strategy alone cuts nitrogen leaching by ~90%. Conservative strategies (T-5%, T-10%) reduce national fertilizer use, irrigation, and GHG emissions by up to 41% (2 Mt yr⁻¹), 15% (3.7 km³ yr⁻¹), and 31% (25 Mt CO₂e yr⁻¹), respectively, while safeguarding economic returns. Machine learning revealed risk-aware strategy and soil legacy as primary drivers of nitrogen management, versus climate for water management. Spatially explicit maps identify over 53% of China’s wheat area as over-fertilized. Our results suggest that ignoring farmers’ decision constraints may overstate practical efficiency gains. The most practical pathway to sustainable intensification may involve modest yield relaxation in exchange for larger environmental benefits. By translating risk preferences into actionable strategies, our work offers a flexible toolkit for sustainable agriculture in China and beyond.",
+        "date": "2026-12-13",
+        "url": "https://doi.org/10.1038/s41467-026-80496-7",
+        "licence": "cc-by-nc-nd",
+        "source": "openalex",
+        "doi": "10.1038/s41467-026-80496-7",
+        "openAlexId": "W7251056176",
+        "subfield": {
+          "id": "subfields/1102",
+          "name": "Agronomy and Crop Science"
+        },
+        "field": {
+          "id": "fields/11",
+          "name": "Agricultural and Biological Sciences"
+        },
+        "topic": {
+          "id": "T12896",
+          "name": "Sustainable Agricultural Systems Analysis"
+        },
+        "citedByCount": 0,
+        "isOpenAccess": true,
+        "oaPdfUrl": "https://www.nature.com/articles/s41467-026-80496-7_reference.pdf",
+        "isPreprint": false,
+        "sourceType": "article",
+        "isRetracted": false,
+        "authors": [
+          "Huimin Zhuang",
+          "Zhao Zhang",
+          "Jialu Xu",
+          "Liangliang Zhang",
+          "Xinyu Wu",
+          "Z.-C. Zhang",
+          "Han Wang",
+          "Jichong Han",
+          "Shaokun Li",
+          "Sichang Li",
+          "S. Jin",
+          "Fulu Tao"
+        ],
+        "venue": "Nature Communications",
+        "indexedDate": "2026-12-14",
+        "referencedWorksCount": 51,
+        "tldr": null,
+        "abstractSource": "source",
+        "score": {
+          "explainability": 0.7372,
+          "everydayRelevance": 0.9667,
+          "freshness": 0.9286,
+          "credibility": 0.745,
+          "total": 0.837,
+          "explainDetail": {
+            "v": 0.5,
+            "s": 1,
+            "q": 1,
+            "c": 1,
+            "t": 0,
+            "j": 0.5854
+          },
+          "everydayDomains": [
+            "weather",
+            "transport",
+            "water",
+            "work"
+          ],
+          "subfieldKey": "subfields/1102",
+          "evidence": [
+            "total 0.8370 = 0.40×explainability + 0.28×everyday + 0.18×freshness + 0.14×credibility",
+            "passes the 0.35 explainability gate (B.2)",
+            "explainability 0.74 = P 0.82 − 0.45×t 0.00 − 0.15×j 0.59",
+            "outcome verbs (v 0.50): reduces, cut",
+            "recognisable subjects (s 1.00): drivers, farmers, crops, wheat (title, ×2), soil",
+            "quantified effect (q 1): percentage",
+            "title concreteness (c 1.00): no penalty",
+            "jargon density (j 0.59): 12/205 abstract tokens are long or alphanumeric",
+            "everyday relevance 0.97: 4 domain(s) — weather, transport, water, work",
+            "everyday terms (5): climate, driver, irrigation, work, productivity",
+            "freshness 0.93: 1 day(s) old (effective date 2026-12-14)",
+            "credibility 0.74 = 0.40×c1 1.00 + 0.25×c2 0.40 + 0.20×c3 1.00 + 0.15×c4 0.30",
+            "c1 1.00: peer-reviewed article in Nature Communications",
+            "c2 0.40: no sample size stated in the abstract",
+            "c3 1.00: open access under cc-by-nc-nd",
+            "c4 0.30: venue citedness is not part of the §10 candidate contract"
+          ]
+        },
+        "enrichmentNote": "not known to Semantic Scholar (DOI:10.1038/s41467-026-80496-7)"
+      },
+      "summary": {
+        "souhrn": "Čínští pěstitelé pšenice hnojí a zalévají raději s rezervou — ztráta úrody bolí víc, než potěší její malý přírůstek. Autoři studie z Nature Communications proto spojili počítačové modely růstu plodin, optimalizační algoritmy a strojové učení a hledali takové dávkování dusíku a vody, které počítá i s touhle nechutí riskovat. Když se úroda měla udržet přesně na stávající úrovni, odtok dusíku do vod klesl v modelu zhruba o devět desetin; při ochotě obětovat 5 až 10 % úrody spotřeba hnojiv klesla až o 41 % (asi dvě pětiny, tedy 2 miliony tun ročně), závlahová voda o 15 % a skleníkové plyny o 31 % — a výdělek farmářů přitom zůstal zachován. Mapy navíc ukazují, že víc než polovina čínských pšeničných ploch dostává víc hnojiva, než potřebuje. Hlavní vzkaz: malý ústupek v úrodě může vynést nečekaně velký ekologický zisk.",
+        "podrobneVysvetleni": "Vědci postavili optimalizační rámec, který místo teoreticky nejlepšího řešení hledá takové, jaké by farmář skutečně přijal. Počítačový model růstu pšenice propojili s evolučními algoritmy (metoda, která řešení postupně „šlechtí\" podobně jako příroda) a se strojovým učením a pro celou Čínu počítali, kolik dusíku a vody dát na pole. Scénáře odstupňovali podle toho, co se smí stát s úrodou: od snahy ji zvýšit o 10 či 5 % až po ochotu ztratit 5 či 10 %. I scénář bez jakékoli ztráty úrody (označený T0) snížil v modelu únik dusíku do vod zhruba o 90 %, tedy asi o devět desetin — dnešní dávky jsou prostě předimenzované. Opatrné scénáře s malou ztrátou úrody pak ubraly na hnojivech až 41 % (2 miliony tun ročně), na závlahové vodě 15 % (3,7 kubického kilometru ročně, tedy zhruba sedminu) a na emisích skleníkových plynů 31 % (25 milionů tun ročně, necelou třetinu), aniž by se propadly příjmy. Strojové učení ukázalo, čím se jednotlivá doporučení řídí: u dusíku hlavně ochotou riskovat a tím, co v půdě zůstalo z minulých let, u vody především podnebím. Mapy označily víc než 53 % čínských pšeničných ploch — tedy víc než polovinu — za přehnojené. Autoři z toho vyvozují, že výpočty, které ignorují obavy farmářů, slibují úspory, jichž se v praxi nedosáhne.",
+        "procJeToDulezite": "Přebytečné hnojivo končí v řekách a studních a jeho výroba stojí energii i peníze; studie ukazuje, že velkou část těchto ztrát lze odstranit, aniž by farmáři přišli o výdělek. Stejná úvaha — malý ústupek v úrodě za velký zisk pro životní prostředí — se týká zemědělství i u nás.",
+        "poznamkaKOmezenim": "Jde o výsledky počítačových simulací pro celou Čínu, ne o měření na skutečných polích, takže skutečné úspory budou záviset na přesnosti modelů i na tom, zda se jimi pěstitelé budou opravdu řídit."
+      },
+      "verification": null,
+      "checks": {
+        "ok": false,
+        "status": "fail",
+        "hard": [
+          {
+            "block": "souhrn",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_gloss:algoritmus",
+            "span": {
+              "start": 215,
+              "end": 224
+            },
+            "matchedText": "algoritmy",
+            "messageCs": "Termín „algoritmus“ není v téže větě vysvětlen běžnými slovy. Doplňte vysvětlení (např. „…, tedy …“) nebo termín nepoužívejte.",
+            "detail": "jargon:no_gloss:algoritmus @ souhrn[215,224]: algoritmy"
+          },
+          {
+            "block": "souhrn",
+            "rule": "unexplained-jargon",
+            "ruleId": "jargon:no_gloss:strojove-uceni",
+            "span": {
+              "start": 227,
+              "end": 241
+            },
+            "matchedText": "strojové učení",
+            "messageCs": "Termín „strojové učení“ není v téže větě vysvětlen běžnými slovy. Doplňte vysvětlení (např. „…, tedy …“) nebo termín nepoužívejte.",
+            "detail": "jargon:no_gloss:strojove-uceni @ souhrn[227,241]: strojové učení"
+          },
+          {
+            "block": "souhrn",
+            "rule": "sentence-length",
+            "ruleId": "readability:R2",
+            "span": {
+              "start": 326,
+              "end": 643
+            },
+            "matchedText": "Když se úroda měla udržet přesně na stávající úrovni, odtok dusíku do vod klesl v modelu zhruba o devět desetin; při ochotě obětovat 5 až 10 % úrody spotřeba hnojiv klesla až o 41 % (asi dvě pětiny, tedy 2 miliony tun ročně), závlahová voda o 15 % a skleníkové plyny o 31 % — a výdělek farmářů přitom zůstal zachován.",
+            "messageCs": "Tato věta má 56 slov a je moc dlouhá: „Když se úroda měla udržet přesně na stávající úrovni, odtok dusíku do vod klesl…“. Rozdělte ji na dvě až tři kratší věty.",
+            "detail": "readability:R2 @ souhrn[326,643]: Když se úroda měla udržet přesně na stávající úrovni, odtok dusíku do vod klesl v modelu zhruba o devět desetin; při ochotě obětovat 5 až 10 % úrody spotřeba hnojiv klesla až o 41 % (asi dvě pětiny, tedy 2 miliony tun ročně), závlahová voda o 15 % a skleníkové plyny o 31 % — a výdělek farmářů přitom zůstal zachován."
+          },
+          {
+            "block": "souhrn",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 675,
+              "end": 683
+            },
+            "matchedText": "polovina",
+            "messageCs": "Číslo „polovina“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „polovina — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ souhrn[675,683]: polovina"
+          },
+          {
+            "block": "podrobneVysvetleni",
+            "rule": "unanchored-number",
+            "ruleId": "number_anchor:unanchored",
+            "span": {
+              "start": 828,
+              "end": 838
+            },
+            "matchedText": "25 milionů",
+            "messageCs": "Číslo „25 milionů“ nemá vysvětlení běžnými slovy (§7.3). Doplňte přirovnání, například „25 milionů — tedy zhruba jeden člověk z osmi“.",
+            "detail": "number_anchor:unanchored @ podrobneVysvetleni[828,838]: 25 milionů"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R1",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "meanSentenceWords=25.40",
+            "messageCs": "Věty jsou v průměru moc dlouhé (25,4 slova). Rozdělte je: jedna věta, jedna myšlenka.",
+            "detail": "readability:R1 @ all[0,0]: meanSentenceWords=25.40"
+          }
+        ],
+        "soft": [
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R3",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "longSentenceCount=3",
+            "messageCs": "Počet vět delších než 30 slov: 3. Zkraťte je na dvě kratší věty.",
+            "detail": "readability:R3 @ all[0,0]: longSentenceCount=3"
+          },
+          {
+            "block": "all",
+            "rule": "sentence-length",
+            "ruleId": "readability:R9",
+            "span": {
+              "start": 0,
+              "end": 0
+            },
+            "matchedText": "compositeIndex=42.8",
+            "messageCs": "Text se celkově čte těžko (index 43 ze 100). Zkraťte věty a nahraďte odborná slova běžnými.",
+            "detail": "readability:R9 @ all[0,0]: compositeIndex=42.8"
+          }
+        ]
+      }
+    }
+  ],
+  "shortfall": null,
+  "degradations": [],
+  "generatedAt": "2026-12-15T05:36:30.669Z",
+  "generatedOn": "2026-12-15",
+  "schemaVersion": 1
+}
